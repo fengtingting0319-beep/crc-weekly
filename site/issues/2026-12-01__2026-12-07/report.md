@@ -1,0 +1,949 @@
+# 结直肠癌研究周报（2026-12-01 至 2026-12-07）
+
+## 本周热点与趋势
+
+1. 肝转移前微环境与精准治疗：Cancer Letters发表综述系统阐述结直肠癌肝转移（CRLM）从原发灶来源外泌体、细胞因子及髓系细胞重塑肝脏为免疫抑制性转移前微环境，到转移定植的多步骤过程，强调CRLM是肠癌死亡首要决定因素，并提出基于微环境特征的精准治疗策略。该综述为肝转移早期干预和联合治疗提供了机制框架。
+2. CDK12-mTOR合成致死新策略：Nature Cancer报道CDK12降解剂BSJ-4-116与mTOR抑制剂依维莫司在结直肠癌中协同抑制细胞增殖并诱导凋亡，体内外实验均证实合成致死效应源于蛋白翻译受损。该研究首次将CDK12非激酶活性依赖的翻译调控功能与mTOR抑制联系起来，为晚期肠癌提供可转化的联合靶点。
+3. ctDNA阳性分子残留病灶的免疫治疗探索：Nature Medicine发表Ib期试验，采用西妥昔单抗联合脐带血来源NK细胞治疗ctDNA阳性、影像学隐匿的MSS结直肠癌分子残留病灶患者，旨在清除微转移灶以预防复发。该研究针对目前无标准治疗的MRD人群，为肝转移高危患者的早期免疫干预提供了新思路。
+4. 抗EGFR治疗跨线延续的III期证据：ESMO Gastrointestinal Oncology报道CAPRI-3随机III期试验，在分子选择的MSS转移性结直肠癌患者中评估一线进展后继续西妥昔单抗联合化疗的疗效。这是首个前瞻性验证EGFR阻断跨线延续策略的III期研究，若阳性将改变现有治疗路径，尤其对肝转移为主的患者具有直接临床意义。
+5. 空间多组学与肿瘤微环境架构解析：Cancer Research开发DiSCoTME深度学习框架，融合组织学与空间转录组数据，在多尺度空间邻域中识别形态与分子程序交汇处涌现的组织状态，克服了现有方法单尺度分析的局限。该工具可揭示肝转移微环境中隐藏的细胞邻域架构，为微环境靶向治疗提供新维度。
+6. 肠道菌群代谢物与化疗增敏机制：Advanced Science基于153例结直肠癌患者（含52例新辅助化疗）的配对黏膜样本，发现应答者菌群与代谢特征显著不同，甘油磷脂代谢物PC(16:0/18:1)通过AURKA/p-AURKA通路增敏化疗。同期Acta Biomaterialia揭示F. nucleatum通过硫醇代谢物灭活顺铂，并设计响应性胶束共载苯甲酰甲硝唑与顺铂以克服细菌介导的耐药，为局部晚期直肠癌和肝转移化疗耐药提供了微生态干预策略。
+
+## 本期 Top10 精读
+
+### UQCRC2乳酸化调控线粒体自噬介导结直肠癌化疗耐受状态（S 级 · 82 分）
+- Molecular Cancer · 2026-09 · IF 33.9 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114399/)
+- 意义与启示：揭示低乳酸/SIRT1-UQCRC2-K430la轴驱动化疗耐受新机制，为克服肠癌残留病灶提供代谢-自噬干预靶点及生物标志物。
+
+### 靶向STAT2克服结直肠癌对EGFR/BRAF抑制的非遗传适应性耐药（S 级 · 80 分）
+- Drug Resistance Updates : Reviews and Commentaries in Antimicrobial and Anticancer Chemotherapy · 2026-11 · IF 21.7 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118683/)
+- 意义与启示：揭示STAT2介导的非遗传适应性耐药新机制，为BRAF V600E突变结直肠癌克服EGFR/BRAF抑制剂耐药提供可转化靶点。
+
+### CDK12非激酶活性调控蛋白翻译，其降解使结直肠癌对mTOR抑制敏感（S 级 · 77 分）
+- Nature Cancer · 2026-12 · IF 28.5 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126908/)
+- 意义与启示：揭示CDK12非激酶依赖的翻译调控新机制，提出CDK12降解剂联合mTOR抑制剂为结直肠癌潜在治疗策略。
+
+### 自噬体相关LC3通过ERK5激活介导结直肠癌5-FU耐药（S 级 · 72 分）
+- Drug Resistance Updates : Reviews and Commentaries in Antimicrobial and Anticancer Chemotherapy · 2026-11 · IF 21.7 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118684/)
+- 意义与启示：揭示LC3-II阳性自噬体作为ERK5磷酸化平台驱动5-FU耐药，提示早期自噬抑制联合ERK5靶向可逆转耐药，为肠癌化疗增敏提供新策略。
+
+### 结直肠癌肝转移：从生态位形成到精准治疗（B 级 · 69 分）
+- Cancer Letters · 2026-12 · IF 10.1 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126309/)
+- 意义与启示：系统阐述CRLM生态位形成机制并映射到精准治疗策略，为克服免疫治疗耐药提供新思路。
+
+### Syndecan-4通过PRKCA-TNFα-NF-κB轴抑制细胞毒性效应T细胞形成驱动MSS型结直肠癌免疫逃逸（B 级 · 69 分）
+- Cell Death & Disease · 2026-09 · IF 9.6 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132794/)
+- 意义与启示：揭示SDC4是MSS型肠癌免疫逃逸的关键驱动因子，为MSS型肠癌（含肝转移）免疫联合治疗提供新靶点与分层标志物。
+
+### CAPRI-3：分子筛选转移性结直肠癌一线进展后继续西妥昔单抗的III期随机试验（S 级 · 68 分）
+- ESMO Gastrointestinal Oncology · 2026-12 · IF — · [原文](https://pubmed.ncbi.nlm.nih.gov/43141778/)
+- 意义与启示：首个在分子筛选人群中前瞻评估一线进展后继续EGFR阻断的III期试验，为抗EGFR再挑战策略提供高级别证据，可能重塑肠癌后线治疗决策。
+
+### 单细胞与空间转录组揭示JUN-MIF程序关联分泌型上皮可塑性与CD74（B 级 · 68 分）
+- Cancer Immunology, Immunotherapy : CII · 2026-11 · IF 5.1 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137754/)
+- 意义与启示：该研究揭示JUN-MIF轴驱动分泌型上皮可塑性及髓系互作，提示其可能促进转移起始而非肝转移定植，为CRLM早期干预提供新靶点。
+
+### 基于CRISPR的增敏基因筛选揭示跨癌种药物超敏反应的遗传预测因子（S 级 · 68 分）
+- Cancer Discovery · 2026-11 · IF 33.3 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111288/)
+- 意义与启示：该研究通过CRISPR筛选构建药物反应遗传图谱，发现结直肠癌中特定基因缺失可预测阿糖胞苷和地西他滨的超敏反应，为肠癌精准治疗提供新生物标志物。
+
+### 脐带血NK细胞联合西妥昔单抗治疗ctDNA阳性结直肠癌微小残留病：I期试验（S 级 · 67 分）
+- Nature Medicine · 2026-12 · IF 50.0 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126926/)
+- 意义与启示：该I期试验首次证实抗体引导的异体NK细胞治疗在ctDNA阳性MRD肠癌中安全可行，虽未达主要终点，但为MRD导向的免疫治疗策略提供了早期信号和优化方向。
+
+## 肝转移（20 篇）
+
+- **具核梭杆菌来源2-羟基丁酸驱动结直肠癌转移** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 71 分 · [原文](https://doi.org/10.64898/2026.11.27.769625)
+  - 该研究揭示Fn通过代谢物2-HB激活ATF3应激通路促进CRC肝转移，为靶向细菌代谢干预转移提供了新思路。
+- **Znf683调控先天样T细胞分化与结直肠癌肝转移免疫监视** ｜ bioRxiv (预印本) · 2026-12-04 ·  级 · 69 分 · [原文](https://doi.org/10.64898/2026.12.03.770939)
+  - 揭示Znf683下调导致肝转移微环境中先天样T细胞去分化，IL-7/IL-15恢复其表达可增强免疫监视，为肝转移免疫治疗提供新靶点。
+- **结直肠癌肝转移：从生态位形成到精准治疗** ｜ Cancer Letters · 2026-12 · B 级 · 69 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126309/)
+  - 系统阐述CRLM生态位形成机制并映射到精准治疗策略，为克服免疫治疗耐药提供新思路。
+- **单细胞与空间转录组揭示JUN-MIF程序关联分泌型上皮可塑性与CD74** ｜ Cancer Immunology, Immunotherapy : CII · 2026-11 · B 级 · 68 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137754/)
+  - 该研究揭示JUN-MIF轴驱动分泌型上皮可塑性及髓系互作，提示其可能促进转移起始而非肝转移定植，为CRLM早期干预提供新靶点。
+- **Podocalyxin调控结直肠癌腺体结构及恶性行为** ｜ bioRxiv (预印本) · 2026-12-01 ·  级 · 67 分 · [原文](https://doi.org/10.64898/2026.07.10.737619)
+  - 该研究揭示PODXL通过TGF-β信号驱动结直肠癌腺体形成，促进肿瘤生长和肝转移，为靶向腺体架构治疗提供新思路。
+- **多尺度空间整合组织学与转录组揭示肿瘤微环境隐藏结构** ｜ Cancer Research · 2026-12 · S 级 · 65 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130434/)
+  - DiSCoTME框架融合组织学与转录组多尺度空间信息，在结直肠癌肝转移中解析出侵袭边缘HLA-DR+抗原呈递细胞界面与坏死区CD11b+免疫抑制髓系龛的对立免疫程序，为肝转移免疫微环境分型及靶向治疗提供新视角。
+- **从预测模型到临床应用：可解释的多模态模型预测结直肠癌异时性肝转移** ｜ NPJ Precision Oncology · 2026-08 · S 级 · 65 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43120031/)
+  - 该研究开发了可解释的多模态模型CMLM，能准确预测结直肠癌术后异时性肝转移，为个体化术后监测和风险分层管理提供了实用工具。
+- **不同KRAS突变亚型重塑结直肠癌肿瘤微环境并影响生存结局** ｜ Journal of Translational Medicine · 2026-09 · B 级 · 63 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127607/)
+  - 揭示KRAS亚型（G12C/G12V/G12A）在预后、转移模式（肝/骨）及免疫微环境上的异质性，为肠癌肝转移风险分层和亚型特异性治疗提供依据。
+- **spDecon：空间组学去卷积的统一框架及其在结直肠癌肝转移中的应用** ｜ bioRxiv (预印本) · 2026-12-05 ·  级 · 60 分 · [原文](https://doi.org/10.64898/2026.12.03.771269)
+  - spDecon提供灵活的空间去卷积框架，能整合多模态数据解析组织微环境，为肠癌肝转移的空间异质性研究提供新工具。
+- **PVE与eLVD在扩大右半肝切除术前促进残肝再生的疗效比较：单中心回顾性队列研究** ｜ Hepatobiliary Surgery and Nutrition · 2026-12 · S 级 · 54 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141098/)
+  - eLVD较PVE显著促进残肝再生并降低肝衰竭风险，可能成为扩大右半肝切除术前新标准，对结直肠癌肝转移手术策略有重要启示。
+- **结直肠癌肝转移热消融局部进展15年趋势：AmCORE登记研究更新** ｜ Cardiovascular and Interventional Radiology · 2026-12 · S 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132967/)
+  - 15年登记数据显示热消融治疗结直肠癌肝转移的局部控制显著改善，近期2年局部控制率近99%，支持其作为一线根治性手段的潜力。
+- **基于术前MRI的自动化影像组学框架预测结直肠癌肝转移术后生存** ｜ Journal of Medical Imaging (bellingham, Wash.) · 2026-11 · C 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141860/)
+  - 该研究开发了全自动AI框架，利用术前MRI实现CRLM术后生存预测，C-index达0.69，与手动分割相当，为无创预后评估和个体化治疗提供工具。
+- **保留肝实质肝切除术在肝脏恶性肿瘤中的现状与展望** ｜ European Journal of Surgical Oncology : the Journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2026-11 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110770/)
+  - 系统阐述保留肝实质肝切除术（PSLR）在结直肠癌肝转移中的价值，强调其支持重复局部治疗和未来治疗灵活性的意义，提示应超越传统终点评估其纵向获益。
+- **整合单细胞与批量转录组分析揭示结直肠癌肝转移中CD8+耗竭T细胞特征及六基因预后模型** ｜ Frontiers in Oncology · 2026 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115152/)
+  - 该研究通过单细胞与批量转录组整合分析，揭示了CD8+耗竭T细胞在结直肠癌肝转移免疫抑制微环境中的作用，并构建了六基因预后模型，为肝转移风险分层和免疫治疗靶点提供新线索。
+- **脾注射MC38细胞建立结直肠癌肝转移模型** ｜ Methods in Cell Biology · 2026 · C 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43119547/)
+  - 该文系统描述了脾注射MC38细胞构建免疫健全小鼠肝转移模型的方法，为结直肠癌肝转移机制与药物临床前研究提供可靠平台。
+- **分子生物标志物指导结直肠癌肝转移手术决策** ｜ Anticancer Research · 2026-12 · B 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132539/)
+  - 系统综述分子标志物在CRLM手术决策中的价值，强调RAS/BRAF/ctDNA等可优化预后分层，但指导手术策略仍需前瞻验证。
+- **化疗相关肝损伤与结直肠癌肝转移切除术后早期结局的回顾性队列研究** ｜ Translational Gastroenterology and Hepatology · 2026 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143664/)
+  - CALI虽常见但与90天结局无稳定关联，肝切除范围仍是PHLF关键因素；APRI/FIB-4术前识别CALI能力有限，提示需更可靠的无创标志物。
+- **消化系统幽灵细胞（毛母质样）癌：一种侵袭性新亚型的临床病理与分子研究** ｜ Virchows Archiv : an International Journal of Pathology · 2026-11 · C 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111555/)
+  - 该研究首次报道消化系统幽灵细胞癌（毛母质样癌），其侵袭性强且缺乏CTNNB1突变，提示肠癌罕见亚型需分子分型指导治疗。
+- **升结肠混合性神经内分泌-非神经内分泌肿瘤孤立性肝转移灶切除一例** ｜ Clinical Journal of Gastroenterology · 2026-11 · C 级 · 23 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108319/)
+  - 罕见混合性神经内分泌-非神经内分泌肿瘤肝转移完全切除后获持久无病生存，提示对孤立可切除肝转移且无肝外病灶者手术可能带来长期控制。
+- **以颈髓髓内转移为首发表现的结直肠腺癌一例报告** ｜ Surgical Neurology International · 2026 · C 级 · 15 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115866/)
+  - 本文报道了以颈髓髓内转移为首发表现的结直肠癌罕见病例，提示对不明原因脊髓病变需警惕肠癌可能，但预后极差，对肝转移研究启示有限。
+
+## 肠癌总体（380 篇）
+
+- **UQCRC2乳酸化调控线粒体自噬介导结直肠癌化疗耐受状态** ｜ Molecular Cancer · 2026-09 · S 级 · 82 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114399/)
+  - 揭示低乳酸/SIRT1-UQCRC2-K430la轴驱动化疗耐受新机制，为克服肠癌残留病灶提供代谢-自噬干预靶点及生物标志物。
+- **靶向STAT2克服结直肠癌对EGFR/BRAF抑制的非遗传适应性耐药** ｜ Drug Resistance Updates : Reviews and Commentaries in Antimicrobial and Anticancer Chemotherapy · 2026-11 · S 级 · 80 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118683/)
+  - 揭示STAT2介导的非遗传适应性耐药新机制，为BRAF V600E突变结直肠癌克服EGFR/BRAF抑制剂耐药提供可转化靶点。
+- **CDK12非激酶活性调控蛋白翻译，其降解使结直肠癌对mTOR抑制敏感** ｜ Nature Cancer · 2026-12 · S 级 · 77 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126908/)
+  - 揭示CDK12非激酶依赖的翻译调控新机制，提出CDK12降解剂联合mTOR抑制剂为结直肠癌潜在治疗策略。
+- **自噬体相关LC3通过ERK5激活介导结直肠癌5-FU耐药** ｜ Drug Resistance Updates : Reviews and Commentaries in Antimicrobial and Anticancer Chemotherapy · 2026-11 · S 级 · 72 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118684/)
+  - 揭示LC3-II阳性自噬体作为ERK5磷酸化平台驱动5-FU耐药，提示早期自噬抑制联合ERK5靶向可逆转耐药，为肠癌化疗增敏提供新策略。
+- **Syndecan-4通过PRKCA-TNFα-NF-κB轴抑制细胞毒性效应T细胞形成驱动MSS型结直肠癌免疫逃逸** ｜ Cell Death & Disease · 2026-09 · B 级 · 69 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132794/)
+  - 揭示SDC4是MSS型肠癌免疫逃逸的关键驱动因子，为MSS型肠癌（含肝转移）免疫联合治疗提供新靶点与分层标志物。
+- **CAPRI-3：分子筛选转移性结直肠癌一线进展后继续西妥昔单抗的III期随机试验** ｜ ESMO Gastrointestinal Oncology · 2026-12 · S 级 · 68 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141778/)
+  - 首个在分子筛选人群中前瞻评估一线进展后继续EGFR阻断的III期试验，为抗EGFR再挑战策略提供高级别证据，可能重塑肠癌后线治疗决策。
+- **基于CRISPR的增敏基因筛选揭示跨癌种药物超敏反应的遗传预测因子** ｜ Cancer Discovery · 2026-11 · S 级 · 68 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111288/)
+  - 该研究通过CRISPR筛选构建药物反应遗传图谱，发现结直肠癌中特定基因缺失可预测阿糖胞苷和地西他滨的超敏反应，为肠癌精准治疗提供新生物标志物。
+- **脐带血NK细胞联合西妥昔单抗治疗ctDNA阳性结直肠癌微小残留病：I期试验** ｜ Nature Medicine · 2026-12 · S 级 · 67 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126926/)
+  - 该I期试验首次证实抗体引导的异体NK细胞治疗在ctDNA阳性MRD肠癌中安全可行，虽未达主要终点，但为MRD导向的免疫治疗策略提供了早期信号和优化方向。
+- **动态转录因子耦合塑造适应性增强子程序驱动肿瘤细胞异质性与生长** ｜ Biorxiv : the Preprint Server for Biology · 2026-11 · B 级 · 67 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134586/)
+  - 揭示SOX17与β-catenin协同建立早期腺瘤表观遗传可塑性，驱动异质性和侵袭，为肠癌肝转移早期干预提供新靶点。
+- **肠道Tet2/Tet3缺失通过增强子高甲基化促进锯齿状结直肠癌及胎儿重编程** ｜ EMBO Reports · 2026-12 · B 级 · 66 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139899/)
+  - 揭示TET酶缺失通过增强子高甲基化激活YAP1相关胎儿程序驱动锯齿状肠癌，为肝转移表观遗传机制提供新视角。
+- **结肠上皮调控图谱揭示5224例结直肠癌基因组中的候选非编码驱动突变** ｜ bioRxiv (预印本) · 2026-12-02 ·  级 · 65 分 · [原文](https://doi.org/10.64898/2026.12.01.770521)
+  - 该研究构建了结肠上皮特异性调控元件图谱，系统鉴定非编码驱动突变，为肠癌（含肝转移）机制研究和靶点发现提供新资源。
+- **Wnt破坏复合物靶向SREBP2调控胆固醇代谢** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 65 分 · [原文](https://doi.org/10.1101/2025.10.12.681896)
+  - 揭示APC通过非β-catenin依赖途径降解SREBP2抑制胆固醇合成，为APC突变肠癌提供代谢靶向新策略。
+- **低位直肠癌外科治疗指南（2026版）** ｜ Zhonghua Wei Chang Wai Ke Za Zhi = Chinese Journal of Gastrointestinal Surgery · 2026-11 · S 级 · 65 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126604/)
+  - 该指南系统规范低位直肠癌外科管理，强调肿瘤根治与功能保留的平衡，为肝转移综合治疗中的原发灶处理提供循证依据。
+- **口服益生菌工厂持续递送PD1/P53外膜囊泡增强结直肠癌免疫治疗** ｜ Journal of Nanobiotechnology · 2026-09 · B 级 · 64 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127461/)
+  - 该研究开发口服益生菌持续递送PD1/P53外膜囊泡，实现协同免疫检查点阻断与抑癌基因恢复，为肠癌免疫治疗提供新策略。
+- **微生物相关代谢物在肿瘤免疫中的共享调控模块、情境依赖结局与治疗转化** ｜ International Journal of Biological Sciences · 2027 · B 级 · 63 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122039/)
+  - 该综述提出“情境过滤”框架解析微生物代谢物在肠癌等肿瘤免疫中的双刃剑作用，为肝转移微环境代谢干预与ICIs联合策略提供理论依据。
+- **幽门螺杆菌CagA特异性CD8+ T细胞从胃播散至肠道促进结直肠癌发生** ｜ bioRxiv (预印本) · 2026-12-03 ·  级 · 63 分 · [原文](https://doi.org/10.64898/2026.12.03.768610)
+  - 揭示胃内Hp感染通过CagA特异性CD8+ T细胞迁移至肠道诱发促瘤炎症，为Hp相关肠癌提供机制依据，提示阻断4β7归巢或为干预策略。
+- **重复元件失调诱导癌症中CD8+ T细胞功能障碍状态** ｜ bioRxiv (预印本) · 2026-12-02 ·  级 · 63 分 · [原文](https://doi.org/10.64898/2026.11.30.770186)
+  - 该研究揭示重复RNA通过逆转录中间体驱动CD8+ T细胞耗竭，TDF可逆转此过程，为肠癌免疫治疗提供新靶点。
+- **血小板促进癌症进展并提供新的生物标志物和治疗靶点** ｜ International Journal of Hematology · 2026-12 · S 级 · 63 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130959/)
+  - 系统阐述血小板在肿瘤转移和免疫逃逸中的核心作用，ALASCCA试验证实低剂量阿司匹林可降低PI3K通路突变结直肠癌复发，为肠癌辅助治疗提供新策略。
+- **肠道黏膜菌群甘油磷脂代谢物POPC通过AURKA/p-AURKA增敏结直肠癌化疗** ｜ Advanced Science (weinheim, Baden-wurttemberg, Germany) · 2026-12 · B 级 · 63 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130679/)
+  - 揭示黏膜菌群-甘油磷脂-POPC-AURKA轴调控新辅助化疗应答，为直肠癌疗效预测与菌群/代谢物增敏策略提供新靶点。
+- **连续远程医疗监测在结直肠手术术后护理路径中的应用：CONTACT-GRECCAR 21试验研究方案** ｜ Colorectal Disease : the Official Journal of the Association of Coloproctology of Great Britain and Ireland · 2026-12 · S 级 · 63 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121145/)
+  - 该试验评估24/7人工支持的远程监测能否缩短高危结直肠手术患者90天累积住院时间，为术后加速康复与再入院预防提供新策略。
+- **FLOWSTATE：利用时间分辨代谢RNA标记推断细胞命运轨迹** ｜ bioRxiv (预印本) · 2026-12-01 ·  级 · 62 分 · [原文](https://doi.org/10.64898/2026.06.11.731638)
+  - 提出FLOWSTATE框架，整合代谢RNA标记与最优传输推断细胞轨迹，揭示去甲基化治疗下结直肠癌细胞命运动态，为肝转移研究提供新工具。
+- **双响应胶束序贯递送苯甲酰甲硝唑与顺铂克服具核梭杆菌介导的化疗耐药** ｜ Acta Biomaterialia · 2026-12 · B 级 · 62 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139339/)
+  - 揭示具核梭杆菌通过硫醇代谢物直接灭活顺铂的新机制，并开发序贯递送纳米平台恢复化疗敏感性，为菌群驱动耐药提供可转化策略。
+- **抗体药物偶联物相关间质性肺病在实体瘤中的发生率：系统综述与Meta分析** ｜ Critical Reviews in Oncology/hematology · 2026-12 · S 级 · 62 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139330/)
+  - 该研究系统量化了ADC相关ILD的总体发生率及药物/载荷/靶点差异，提示结直肠癌ADC治疗中ILD风险较高（9%），需加强风险分层与监测。
+- **基于真实世界数据因果推断的结直肠癌粪便潜血筛查经济学评价** ｜ Gastroenterology · 2026-11 · S 级 · 62 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110266/)
+  - 利用真实世界个体数据因果推断评估粪便筛查成本效果，结果不确定，提示需优化筛查方案并谨慎解读模型外推结论。
+- **维生素在癌症发生、进展与治疗中的作用：临床证据、分子机制与精准转化** ｜ Journal of Cancer · 2026 · B 级 · 62 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129213/)
+  - 系统阐述维生素在癌症中的双刃剑作用，强调基于癌症类型、基线状态和分子亚型的精准补充策略，对肠癌及肝转移的维生素干预研究具有指导意义。
+- **整合空间蛋白质组学与组织学映射揭示结直肠癌预后免疫生态系统** ｜ medRxiv (预印本) · 2026-12-01 ·  级 · 61 分 · [原文](https://doi.org/10.64898/2026.11.30.26369340)
+  - CIPHER框架通过组织学直接推断空间蛋白质组生态位，在III期肠癌中识别预后相关免疫生态并提升风险分层，为肝转移微环境研究提供可扩展工具。
+- **结直肠癌空间图谱揭示保守上皮程序与免疫微环境架构** ｜ bioRxiv (预印本) · 2026-12-01 ·  级 · 61 分 · [原文](https://doi.org/10.64898/2026.11.29.769901)
+  - 该研究构建了结直肠癌发生全过程的时空图谱，鉴定出跨物种保守的肿瘤上皮转录程序及空间分隔的免疫-上皮生态位，为靶向微环境互作提供新框架。
+- **circDNAJC3通过CMA调控MSH6促进直肠癌新辅助放化疗抵抗** ｜ Medcomm · 2026-12 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141162/)
+  - 揭示circDNAJC3经CMA-NHEJ轴介导直肠癌放化疗抵抗，为LARC疗效预测与增敏靶点提供新依据。
+- **代谢应激在肿瘤发生中选择PI3K-AKT通路基因改变** ｜ Iscience · 2026-12 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140775/)
+  - 揭示肥胖/糖尿病通过代谢应激塑造肠癌遗传演化，提示PI3K-AKT通路突变是代谢相关肠癌的驱动事件，为肝转移风险分层及二甲双胍干预提供依据。
+- **细菌溶血磷脂连接膳食磷脂酰胆碱与IBS内脏高敏感** ｜ Gastroenterology · 2026-12 · S 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139146/)
+  - 揭示肠道菌群将膳食磷脂酰胆碱转化为LPC/LPA并经TRPC5/LPAR1/3致内脏高敏感的机制，为肠癌及肝转移中的菌群-饮食-代谢轴研究提供可借鉴范式。
+- **整合组织与血清谱确立MMP7为结直肠癌预后标志物** ｜ British Journal of Cancer · 2026-12 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127015/)
+  - 组织与血清MMP7均独立预示结直肠癌不良生存，并与EMT及免疫信号相关，为预后分层提供新生物标志物。
+- **联合抗阻与有氧运动对转移性结直肠癌一线化疗患者健康相关生活质量的随机对照试验（REACH）：试验方案** ｜ Colorectal Disease : the Official Journal of the Association of Coloproctology of Great Britain and Ireland · 2026-12 · S 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121136/)
+  - REACH试验将评估运动对mCRC一线化疗患者HRQoL的影响，为制定该人群运动指南提供高级别证据，提示运动干预可能成为支持治疗新标准。
+- **癌前结直肠病变通过HLA-I呈递生殖细胞限制性抗原** ｜ Biorxiv : the Preprint Server for Biology · 2026-11 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134704/)
+  - 该研究揭示癌前病变已存在生殖细胞限制性抗原的HLA-I呈递，为肠癌早期免疫干预及肝转移预防提供新靶点。
+- **Colibactin诱导DNA损伤激活cGAS-STING信号并通过线粒体DNA释放放大炎症反应** ｜ Biorxiv : the Preprint Server for Biology · 2026-11 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134584/)
+  - 揭示colibactin通过cGAS-STING及mtDNA释放双阶段放大炎症的机制，为肠道菌群相关肠癌发生提供新靶点。
+- **DDB2核仁定位介导结直肠癌奥沙利铂耐药** ｜ Biorxiv : the Preprint Server for Biology · 2026-11 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134494/)
+  - 揭示DDB2通过核仁应激修复通路特异性介导奥沙利铂耐药，为结直肠癌（含肝转移）铂类耐药提供新靶点与分层标志物。
+- **多模态cfDNA分析揭示mCRC抗EGFR治疗获得性耐药中的基因组异质性与染色质可及性变化** ｜ Clinical Cancer Research : an Official Journal of the American Association for Cancer Research · 2026-11 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111993/)
+  - 该研究通过纵向ctDNA多模态分析揭示抗EGFR耐药以亚克隆基因组异质性为主，并首次发现染色质可及性动态变化，提示非遗传机制在耐药中的重要作用，为液体活检监测肿瘤演化提供新思路。
+- **日本肿瘤内科学会结直肠癌分子检测指南第6版** ｜ Cancer Science · 2026-11 · S 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108526/)
+  - 该指南更新了RAS、HER2、CGP及MRD检测的临床推荐，强调MRD用于术后风险分层和监测，但MRD指导辅助治疗的证据有限，提示肠癌肝转移研究需关注MRD的临床应用边界。
+- **FGF21在结直肠癌相关恶病质中保护脂肪组织与代谢稳态** ｜ Nature Progress. Oncology · 2026 · B 级 · 61 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135794/)
+  - FGF21通过抑制炎症和促进脂肪生成保护脂肪组织，为肠癌恶病质的监测与治疗提供新靶点。
+- **跨单细胞与空间转录组的γδ T细胞多层级预测与图谱表征** ｜ bioRxiv (预印本) · 2026-12-02 ·  级 · 60 分 · [原文](https://doi.org/10.64898/2026.11.24.769075)
+  - 该研究开发了基于转录组的γδ T细胞识别与亚型预测工具，并在结直肠癌空间转录组中定位候选γδ T细胞区域，为肠癌免疫微环境研究提供新方法。
+- **纳米颗粒递送至结直肠癌：从生物屏障到适配性3D模型** ｜ Journal of Controlled Release : Official Journal of the Controlled Release Society · 2026-12 · B 级 · 60 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143150/)
+  - 系统梳理纳米颗粒经口服/静脉途径遭遇的肠癌生物屏障，提出以问题为导向的3D模型选择框架，为纳米药物临床转化提供方法学支撑。
+- **MTHFD2通过激活EGFR信号驱动结直肠癌进展及化疗耐药** ｜ IUBMB Life · 2026-12 · B 级 · 60 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132737/)
+  - 揭示MTHFD2-EGFR轴驱动肠癌进展和5-FU耐药，为靶向MTHFD2联合化疗提供新策略，对肝转移治疗有潜在启示。
+- **肿瘤不可知ctDNA联合MRI预测局部晚期直肠癌新辅助治疗后病理完全缓解** ｜ Clinical Cancer Research : an Official Journal of the American Association for Cancer Research · 2026-12 · A 级 · 60 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130709/)
+  - 肿瘤不可知ctDNA联合MRI可提升pCR预测及风险分层，支持LARC非手术管理决策，但需外部验证。
+- **转移性结直肠癌一线免疫检查点抑制剂与靶向治疗的系统评价及贝叶斯网络Meta分析** ｜ Translational Cancer Research · 2026-11 · B 级 · 60 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141114/)
+  - 该网络Meta分析在生物标志物分层下比较一线方案，提示FOLFOXIRI+贝伐珠单抗在分子未选择人群PFS/OS占优但毒性增加，dMMR/MSI-H中免疫联合获益显著，支持按分子分型选择一线策略。
+- **结直肠癌早期生长缓慢且持续时间长：基于fCpG甲基化谱的贝叶斯推断** ｜ Research Square · 2026-11 · B 级 · 60 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134822/)
+  - 该研究揭示结直肠癌早期生长常受细胞丢失限制而缓慢延长，提示早期干预窗口可能比预期更宽，并为肝转移早期播散机制提供新视角。
+- **PNRC1驱动结直肠癌中p53的自我强化激活** ｜ International Journal of Biological Sciences · 2027 · B 级 · 59 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121991/)
+  - 揭示PNRC1作为p53直接靶点，通过竞争性置换MDM2稳定p53，形成正反馈环路，为p53野生型结直肠癌提供新机制与预后标志物。
+- **患者来源类器官指导不同基因突变结直肠癌的个体化治疗** ｜ International Journal of Biological Sciences · 2027 · A 级 · 59 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121947/)
+  - 该研究利用患者来源类器官为不同基因突变结直肠癌提供个体化治疗指导，提示类器官药敏检测有望优化肠癌精准治疗及肝转移患者的药物选择。
+- **单细胞DNA测序克隆与系统发育推断方法的性能基准测试** ｜ bioRxiv (预印本) · 2026-12-02 ·  级 · 59 分 · [原文](https://doi.org/10.64898/2026.11.30.770329)
+  - 系统评估9种scDNA-seq计算方法在克隆聚类、基因型恢复和系统发育重建中的优劣，为肠癌肝转移单细胞进化研究提供方法选择指南。
+- **合成海鞘素耐药机制揭示细胞身份决定ABCB1介导的药物外排** ｜ bioRxiv (预印本) · 2026-12-02 ·  级 · 59 分 · [原文](https://doi.org/10.64898/2026.11.26.769451)
+  - 该研究揭示未分化间质样癌细胞通过AP-1/TEAD-CD44/PIM1轴上调ABCB1导致合成海鞘素耐药，为肠癌肝转移中ABCB1作为生物标志物及联合PIM1/ABCB1抑制剂提供依据。
+- **合成海鞘素耐药机制揭示细胞身份决定ABCB1介导的药物外排** ｜ bioRxiv (预印本) · 2026-12-01 ·  级 · 59 分 · [原文](https://doi.org/10.64898/2026.11.26.769451)
+  - 该研究揭示未分化间质样癌细胞通过AP-1/TEAD-CD44/PIM1轴上调ABCB1导致合成海鞘素耐药，为肠癌肝转移中ABCB1作为生物标志物及联合PIM1/ABCB1抑制剂提供依据。
+- **NRF2驱动的肿瘤适应与治疗耐药：进化框架的提出** ｜ Molecular Aspects of Medicine · 2026-12 · B 级 · 59 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125738/)
+  - 提出NRF2激活从生理保护转向病理适应的进化框架，为肠癌耐药及肝转移提供新视角，提示NRF2作为功能生物标志物需前瞻验证。
+- **智能铁死亡增敏平台逆转结直肠癌等肿瘤化疗和靶向治疗耐药** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 59 分 · [原文](https://doi.org/10.64898/2026.11.17.767181)
+  - 该研究开发了NF-κB响应型rAAV-T7平台，通过靶向七个铁死亡防御基因增敏耐药肿瘤，为克服肠癌化疗耐药及肝转移治疗提供新策略。
+- **合成海鞘素耐药机制揭示细胞身份决定ABCB1介导的药物外排** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 59 分 · [原文](https://doi.org/10.64898/2026.11.26.769451)
+  - 该研究揭示未分化间质样癌细胞通过AP-1/TEAD-CD44/PIM1轴上调ABCB1导致合成海鞘素耐药，为肠癌肝转移中ABCB1作为生物标志物及联合PIM1/ABCB1抑制剂提供依据。
+- **合成海鞘素耐药机制揭示细胞身份决定ABCB1介导的药物外排** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 59 分 · [原文](https://doi.org/10.64898/2026.11.26.769451)
+  - 该研究揭示未分化间质样癌细胞通过AP-1/TEAD-CD44/PIM1轴上调ABCB1导致合成海鞘素耐药，为肠癌肝转移中ABCB1作为生物标志物及联合PIM1/ABCB1抑制剂提供依据。
+- **基于CT影像组学与CAF转录组特征的结直肠癌T分期风险分层多组学研究** ｜ The Journal of Pathology · 2026-11 · B 级 · 59 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114040/)
+  - 该研究构建了影像-转录组关联框架，将CT影像组学与CAF相关基因特征相连，实现无创T分期风险分层，为肠癌术前精准评估及肝转移风险预测提供新思路。
+- **原型增强分层图神经网络用于胃肠道肿瘤全切片图像分析** ｜ Medical Image Analysis · 2026-11 · C 级 · 59 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112628/)
+  - 提出ProtoPath-HGNN模型，整合细胞-组织分层建模与原型引导亲和学习，在胃癌、结直肠癌、肝癌和胰腺癌队列中提升生存预测与分期性能，为肠癌肝转移的计算病理分析提供新工具。
+- **C1orf198通过结合Septin2并激活DNA损伤修复促进结直肠癌放疗抵抗** ｜ Frontiers in Pharmacology · 2026 · B 级 · 59 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128772/)
+  - 揭示C1orf198-Septin2轴通过稳定Septin2上调RAD51增强DNA损伤修复导致放疗抵抗，为肠癌放疗增敏提供新靶点。
+- **HER2变异结直肠癌诊断与靶向治疗专家共识（2026版）** ｜ Zhonghua Wei Chang Wai Ke Za Zhi = Chinese Journal of Gastrointestinal Surgery · 2026-12 · S 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140032/)
+  - 该共识规范了HER2检测与靶向治疗，为HER2变异肠癌患者提供了标准化诊疗路径，提示肝转移患者也应重视HER2筛查以指导精准治疗。
+- **第6版WHO消化系统肿瘤分类结直肠肿瘤更新解读** ｜ Zhonghua Bing Li Xue Za Zhi = Chinese Journal of Pathology · 2026-12 · S 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43119364/)
+  - 系统解读WHO第6版结直肠肿瘤分类核心更新，为病理诊断和临床风险分层提供新标准，影响肠癌精准诊疗。
+- **多奈哌齐治疗慢性奥沙利铂诱导的周围神经病变：随机三盲II期信号探索试验** ｜ Eclinicalmedicine · 2026-12 · A 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116111/)
+  - 多奈哌齐在II期试验中达到预设疗效阈值，但安慰剂效应显著，提示需更大样本验证；对肠癌奥沙利铂神经毒性管理有启示。
+- **脂代谢转录组图谱揭示ARSB抑制结直肠癌生长及免疫逃逸** ｜ Cellular Oncology (dordrecht, Netherlands) · 2026-09 · B 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133046/)
+  - 构建脂代谢预后模型并鉴定ARSB为抑癌因子，通过抑制ERK和增强MHC-I抗原呈递、降低PD-L1克服免疫逃逸，为肠癌免疫治疗提供新靶点。
+- **单细胞信息机器学习预后模型预测结直肠癌总生存并揭示TMEM220连接铁死亡与T细胞耗竭** ｜ Translational Gastroenterology and Hepatology · 2026 · B 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143726/)
+  - 该研究构建并外部验证了33基因单细胞信息预后模型，并揭示TMEM220通过促进铁死亡、抑制T细胞耗竭发挥抑癌作用，为肠癌预后分层和微环境靶点提供新思路。
+- **基于CRISPR的功能肿瘤学在结直肠癌中的应用：从基因组解析到精准治疗工程** ｜ Frontiers in Immunology · 2026 · B 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141624/)
+  - 系统梳理CRISPR在结直肠癌功能靶点发现、模型构建及治疗工程中的前沿应用，为克服MSS型免疫治疗抵抗和肝转移提供新思路。
+- **结直肠手术中线与造口切口疝的预防：叙述性综述** ｜ Journal of Abdominal Wall Surgery : JAWS · 2026 · S 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134557/)
+  - 系统梳理了结直肠手术切口疝预防的最佳证据，强调小针距连续缝合、预防性补片及微创入路的多模式策略，对降低肝转移患者术后长期并发症具有临床指导意义。
+- **晚期结直肠癌精准肿瘤学2.0：耐药状态药理学与肿瘤生态系统重塑** ｜ Frontiers in Pharmacology · 2026 · B 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129121/)
+  - 综述提出基于纵向分子评估（如ctDNA）指导耐药后治疗选择，强调ctDNA引导的前瞻验证比未经验证的表达特征更紧迫，为肝转移耐药管理提供新框架。
+- **人工智能辅助多层面CT体成分分析预测结直肠癌无复发生存：多中心队列研究** ｜ Frontiers in Nutrition · 2026 · B 级 · 58 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121301/)
+  - AI多层面CT体成分分析可提升结直肠癌复发风险分层，提示宿主相关影像特征在肠癌预后及免疫治疗反应中的潜在价值。
+- **Chimera：随参考基因组积累精准解析宏基因组中近缘物种** ｜ bioRxiv (预印本) · 2026-12-06 ·  级 · 57 分 · [原文](https://doi.org/10.1101/2025.03.26.645388)
+  - Chimera通过全基因组验证模糊读段，提升近缘物种分类精度，在结直肠癌队列中保留Fusobacterium animalis的癌症关联，为微生物组-肠癌研究提供更可靠工具。
+- **单细胞空间图谱揭示早期结直肠癌组织微环境改变** ｜ bioRxiv (预印本) · 2026-12-06 ·  级 · 57 分 · [原文](https://doi.org/10.1101/2024.11.20.622725)
+  - 该研究利用CODEX空间技术揭示FAP模型早期癌变中CAF增加、免疫抑制及血管生成等微环境重塑，为肠癌早期检测和干预提供新靶点。
+- **大肠杆菌中抗生素耐药、colibactin产生及免疫的共选择塑造克隆成功** ｜ bioRxiv (预印本) · 2026-12-01 ·  级 · 57 分 · [原文](https://doi.org/10.1101/2025.11.17.686825)
+  - 揭示colibactin产生与抗生素耐药存在适应度代价和共选择，提示产colibactin大肠杆菌的克隆成功受生态竞争与耐药共进化影响，为肠癌细菌致癌机制研究提供进化视角。
+- **靶向MINK1增强CD8+T细胞持续抗肿瘤免疫** ｜ Cell Reports. Medicine · 2026-12 · B 级 · 57 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132034/)
+  - 揭示ROS通过MINK1抑制CD8+T细胞抗肿瘤功能，为肠癌及肝转移免疫治疗提供新靶点与联合策略。
+- **整合细菌-噬菌体防御与移动组特征区分低生物量癌症宏基因组中的人源MAGs与污染** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 57 分 · [原文](https://doi.org/10.64898/2026.11.27.769564)
+  - 该研究提出用噬菌体-宿主共进化及移动组特征鉴别癌症低生物量宏基因组中的真实微生物，为肠癌微生物组研究去污染提供新方法。
+- **ERRα高表达通过STING/IFN-β/IRDS通路促进结直肠癌进展及化疗耐药** ｜ Nan Fang Yi Ke Da Xue Xue Bao = Journal of Southern Medical University · 2026-11 · B 级 · 57 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113284/)
+  - 揭示ERRα通过持续激活cGAS-STING-IFN-β-IRDS轴驱动肠癌进展与化疗耐药，为预后标志物及联合靶点提供依据。
+- **pks+大肠杆菌驱动结直肠癌发生的扩展范围综述** ｜ Asian Pacific Journal of Cancer Prevention : APJCP · 2026-11 · B 级 · 57 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112007/)
+  - 系统整合pks+大肠杆菌通过基因毒性、表观遗传和免疫调节多途径促肠癌的证据，为微生物相关肠癌机制研究和潜在干预策略提供框架。
+- **EI24通过调控自噬-EMT信号轴及凋亡抑制结直肠癌转移** ｜ Cellular Signalling · 2026-12 · B 级 · 56 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132295/)
+  - 揭示EI24作为转移抑制因子通过自噬-EMT轴和凋亡通路抑制肠癌转移，为转移性CRC提供预后标志物和潜在治疗靶点。
+- **压电催化磺化实现非基因竞争性结直肠癌治疗** ｜ Journal of the American Chemical Society · 2026-12 · S 级 · 56 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123094/)
+  - 该研究利用超声响应压电纳米材料实现RPL32蛋白原位磺化，诱导结直肠癌细胞竞争性凋亡，为肠癌提供非基因编辑治疗新策略，但肝转移应用尚待验证。
+- **多胺代谢亚型预测结直肠癌预后及免疫景观** ｜ Cancer Treatment and Research Communications · 2026-11 · B 级 · 56 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110974/)
+  - 该研究通过单细胞和多队列转录组分析，构建了基于多胺代谢的结直肠癌分子分型与预后模型，揭示其与免疫抑制和免疫治疗耐药相关，为代谢分层和精准治疗提供新思路。
+- **细胞外囊泡异质性在结直肠癌中的研究：从生物学多样性到治疗转化与精准干预** ｜ International Journal of Biological Sciences · 2027 · B 级 · 55 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122249/)
+  - 该综述提出整合EV异质性的转化框架，为结直肠癌（含肝转移）的生物标志物分层和精准治疗提供新思路。
+- **局部进展期直肠癌新辅助治疗后治疗策略优化的系统综述与网状Meta分析** ｜ Indian Journal of Surgical Oncology · 2026-11 · S 级 · 55 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143906/)
+  - 该研究证实对新辅助治疗后反应良好的LARC患者，W&W和LE的长期生存与TME相当但局部复发风险增加，为个体化器官保留策略提供了高级别证据，提示需严格筛选和监测。
+- **靶向α射线在不同小鼠肿瘤模型中差异调控肿瘤细胞内在炎症程序与免疫原性反应** ｜ European Journal of Nuclear Medicine and Molecular Imaging · 2026-11 · B 级 · 55 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111614/)
+  - 靶向α治疗虽普遍诱导DNA损伤，但免疫原性细胞死亡和炎症反应因肿瘤类型而异，提示肠癌肝转移应用需结合免疫表型筛选获益人群。
+- **肿瘤源性B7-H3通过BH4介导的代谢重编程促进结直肠癌转移** ｜ Pathology, Research and Practice · 2026-11 · B 级 · 55 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110870/)
+  - 揭示B7-H3通过BH4代谢重编程激活CAF并分泌IL-6促进CRC转移的新机制，为靶向肿瘤-基质互作提供潜在治疗靶点。
+- **GLP-1受体激动剂在癌症中的情境依赖性效应：机制决定因素、肿瘤异质性与临床解读** ｜ Molecular Biomedicine · 2026-11 · B 级 · 55 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108294/)
+  - 该综述系统评估GLP-1RA与多种癌症（含结直肠癌）的关联，强调肿瘤异质性和间接代谢效应，提示肠癌研究需区分直接受体作用与全身代谢改善的混杂影响。
+- **细胞因子信息单细胞与批量转录组细化结直肠癌风险分层并确定TBX19为优先候选基因** ｜ Frontiers in Immunology · 2026 · B 级 · 55 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121694/)
+  - 该研究通过整合单细胞和批量转录组数据，构建细胞因子相关免疫治疗反应基因集，细化结直肠癌风险分层，并鉴定TBX19为预后候选基因，为肠癌免疫治疗响应预测和肝转移机制研究提供新视角。
+- **直肠癌器官保留策略中肿瘤反应评估：第14周与第24周相似——OPERA III期试验事后分析** ｜ Digestive and Liver Disease : Official Journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver · 2026-12 · S 级 · 54 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126732/)
+  - OPERA试验事后分析表明，直肠癌新辅助治疗后第14周评估即可指导等待观察决策，nCR与cCR预后相当，支持早期评估和密切监测而非立即手术，为器官保留策略的时机优化提供依据。
+- **康艾注射液多组学与血清化学分析揭示其抗结直肠癌活性成分及谷胱甘肽氧化还原干扰机制** ｜ Journal of Ethnopharmacology · 2026-12 · B 级 · 54 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126451/)
+  - 该研究整合多组学与血清化学分析，阐明康艾注射液通过谷胱甘肽依赖性氧化还原失衡发挥抗结直肠癌作用，为中药辅助治疗肠癌的机制解析提供范例，但肝转移相关性未涉及。
+- **腹腔热灌注化疗联合肿瘤细胞减灭术及系统治疗改善结直肠癌腹膜转移预后：更新Meta分析** ｜ Oncology · 2026-11 · S 级 · 54 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112297/)
+  - 该更新Meta分析证实HIPEC联合CRS及系统治疗可显著改善结直肠癌腹膜转移患者OS和PFS，为腹膜转移综合治疗策略提供高级别证据，但PCI分层获益不一致提示需精准选择患者。
+- **结直肠癌相关厌氧菌通过破坏上皮屏障并激活炎症通路促进肿瘤侵袭性** ｜ Frontiers in Cellular and Infection Microbiology · 2026 · B 级 · 54 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115364/)
+  - 揭示特定厌氧菌通过破坏肠上皮屏障、激活炎症通路增强肠癌侵袭性，为菌群相关肝转移机制及微生态干预提供新线索。
+- **EasyDecon：面向高分辨率空间转录组数据的高效细胞类型映射工具** ｜ bioRxiv (预印本) · 2026-12-02 ·  级 · 53 分 · [原文](https://doi.org/10.1101/2025.04.08.647764)
+  - EasyDecon为高分辨率空间转录组提供轻量级细胞类型注释框架，支持跨平台迁移与空间生态位检测，有助于解析结直肠癌及肝转移的空间异质性。
+- **ACSL4的SUMO化与泛素化拮抗调控结直肠癌铁死亡** ｜ Cell Death and Differentiation · 2026-12 · S 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132847/)
+  - 揭示ACSL4 K661位点SUMO化/泛素化开关调控铁死亡的新机制，为靶向ACSL4 SUMO化增强铁死亡抗肿瘤疗法提供依据，对肠癌治疗策略有潜在启示。
+- **Apc/Kras突变小鼠自发性结直肠肿瘤模型的表型与转录组特征** ｜ Molecular Oncology · 2026-12 · B 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117171/)
+  - 该模型快速自发形成腺瘤且转录组与早期人CRC一致，为结直肠癌化学预防及早期干预研究提供了可靠临床前平台。
+- **TRACE整合空间与单细胞转录组解析结直肠癌组织细胞组成** ｜ bioRxiv (预印本) · 2026-11-30 ·  级 · 53 分 · [原文](https://doi.org/10.64898/2026.11.28.768767)
+  - TRACE提供半监督空间解卷积框架，可精细刻画肠癌组织细胞组成与空间组织，为肝转移微环境解析提供通用工具。
+- **知识引导的多智能体框架K-MAD用于癌症蛋白互作网络功能模块发现** ｜ Briefings in Bioinformatics · 2026-11 · C 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131130/)
+  - K-MAD整合文献知识与PPI拓扑提升疾病通路模块识别，为肠癌肝转移的分子分型与靶点发现提供可解释的计算工具。
+- **手术入路对直肠癌术后性功能影响的系统评价与Meta分析** ｜ The Journal of Sexual Medicine · 2026-11 · B 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111256/)
+  - 机器人直肠癌手术或更利于术后性功能恢复，尤其女性，为术式选择提供功能学依据，但需更多前瞻性验证。
+- **基于生理药代动力学模型评估UGT1A1多态性对腹腔伊立替康SN-38暴露的影响** ｜ European Journal of Pharmaceutical Sciences : Official Journal of the European Federation for Pharmaceutical Sciences · 2026-11 · C 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110190/)
+  - 该PBPK模型揭示UGT1A1活性降低显著增加腹腔伊立替康活性代谢物SN-38全身暴露，为弱代谢者纳入腹腔化疗试验及个体化剂量调整提供依据。
+- **多模态淋巴结影像组学联合临床特征术前预测直肠癌淋巴结转移：多中心研究** ｜ Frontiers in Oncology · 2026 · B 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140465/)
+  - 多模态淋巴结影像组学联合临床特征可提升直肠癌淋巴结转移术前预测准确性，为个体化治疗决策提供量化依据。
+- **基于T2加权MRI的列线图整合影像组学、深度学习和临床因素用于T3-T4期直肠癌肿瘤沉积的术前预测：一项双中心回顾性研究** ｜ Frontiers in Oncology · 2026 · B 级 · 53 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121654/)
+  - 该研究开发并验证了一种基于T2WI的列线图，整合影像组学、深度学习和CA19-9，可术前预测T3-T4期直肠癌肿瘤沉积，有助于个体化风险分层，但需前瞻性多中心验证。
+- **SARIFA：结直肠癌浸润前沿的简易H&E生物学标志物** ｜ Virchows Archiv : an International Journal of Pathology · 2026-12 · B 级 · 52 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139942/)
+  - SARIFA是结直肠癌浸润前沿直接接触脂肪细胞的H&E可识别模式，与不良预后和免疫抑制微环境相关，提示其作为预后标志物及代谢-免疫治疗靶点的潜力。
+- **鞘氨醇-1-磷酸在肠道健康与疾病中的新兴作用** ｜ Pharmacology & Therapeutics · 2026-12 · B 级 · 52 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139282/)
+  - 系统阐述S1P信号在肠道稳态、免疫调节及结直肠癌中的作用，为靶向S1P通路治疗肠癌提供理论依据。
+- **辅助性T细胞浸润的预后作用因结直肠癌分子亚型而异** ｜ Gut Microbes · 2026-12 · B 级 · 52 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133156/)
+  - 揭示Th细胞浸润的预后价值依赖肿瘤分子亚型，提示肠癌免疫微环境评估需结合分型，为肝转移免疫治疗分层提供依据。
+- **基线预后与晚期实体瘤一线免疫治疗策略的疗效差异：多队列目标试验模拟** ｜ Medrxiv : the Preprint Server for Health Sciences · 2026-11 · B 级 · 52 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134714/)
+  - 基线预后可影响一线免疫联合化疗的获益程度，提示在肠癌dMMR/MSI-H亚组中免疫治疗获益不受预后影响，但需结合预后分层优化治疗选择。
+- **预防性切口负压伤口治疗对比传统敷料在急诊结直肠手术中的系统评价** ｜ Cureus · 2026-11 · B 级 · 52 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122280/)
+  - 预防性负压伤口治疗未能一致降低急诊结直肠手术感染率，但安全性好且改善早期恢复，提示需标准化试验明确获益人群。
+- **14基因预后特征预测II-III期结肠癌辅助化疗后复发风险** ｜ BMC Cancer · 2026-11 · B 级 · 52 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43107984/)
+  - 该研究构建并验证了14基因预后模型，可预测II-III期结肠癌患者辅助化疗后的复发风险，为个体化辅助治疗提供依据，对肠癌肝转移风险分层有潜在启示。
+- **复方草药抗结直肠癌分子机制的系统性综合** ｜ Animal Models and Experimental Medicine · 2026-12 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43144445/)
+  - 该文揭示多种复方草药通过共享信号网络（NF-κB、PI3K/AKT/mTOR等）发挥抗结直肠癌作用，为开发标准化植物药辅助治疗提供机制依据。
+- **基于Allocoprococcus comes裂解物的双功能mRNA制剂用于结直肠癌免疫基因治疗** ｜ Journal of Controlled Release : Official Journal of the Controlled Release Society · 2026-12 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143153/)
+  - 该研究利用肠道共生菌裂解物增强mRNA递送与免疫刺激，为结直肠癌免疫基因治疗提供新策略，但肝转移模型未验证，需进一步转化研究。
+- **HLA超型在pMMR转移性结直肠癌接受FOLFOXIRI/贝伐珠单抗±阿替利珠单抗治疗中的预后和预测作用：AtezoTRIBE研究** ｜ JCO Precision Oncology · 2026-12 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131502/)
+  - 本研究首次在pMMR mCRC中揭示胚系HLA超型（B44、DR9）与免疫联合治疗预后相关，提示HLA分型或可指导免疫治疗获益人群筛选，值得前瞻验证。
+- **MetAssist 1.0深度学习模型在前瞻性临床实践中辅助结直肠癌淋巴结转移检测的可行性研究** ｜ Ebiomedicine · 2026-12 · A 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126081/)
+  - 该前瞻性研究证实AI辅助工作流可安全整合于结直肠癌淋巴结转移病理诊断，提高微转移检出并节省首读时间，为肠癌精准分期和肝转移风险分层提供新工具。
+- **RAPIDO试验放疗质量控制及其对局部复发的影响** ｜ Radiotherapy and Oncology : Journal of the European Society for Therapeutic Radiology and Oncology · 2026-11 · C 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110143/)
+  - RAPIDO试验中TNT组局部复发增加并非由放疗质量差异解释，提示需探索其他生物学或治疗因素。
+- **术前口服抗生素对结肠微生物组影响的临床研究方案** ｜ Contemporary Clinical Trials · 2026-11 · A 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110043/)
+  - CABE试验子研究揭示口服抗生素肠道准备如何改变结肠微生物组，并与吻合口漏相关，为优化肠道准备、减少肠癌术后并发症提供机制依据。
+- **FIT筛查项目中近端锯齿状息肉检出率的10年趋势** ｜ Clinical Gastroenterology and Hepatology : the Official Clinical Practice Journal of the American Gastroenterological Association · 2026-11 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109970/)
+  - 荷兰FIT筛查10年数据显示近端锯齿状息肉检出率从10%升至14.3%，提示内镜医师质量指标持续改善，对肠癌筛查中锯齿状病变的识别与间期癌防控有启示。
+- **体力活动、性激素与胰岛素通路生物标志物与四种癌症风险的孟德尔随机化研究** ｜ JNCI Cancer Spectrum · 2026-11 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108805/)
+  - 该研究通过孟德尔随机化发现IGF-1是唯一与体力活动和结直肠癌风险均相关的生物标志物，但方向不支持其介导保护作用，提示IGF-1通路值得进一步研究而非确立中介角色。
+- **METTL3/YTHDF1介导m6A修饰调控MCM10促进结直肠癌进展及M2巨噬细胞极化** ｜ Cellular and Molecular Life Sciences : CMLS · 2026-09 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108166/)
+  - 揭示MCM10通过m6A修饰稳定并诱导M2巨噬细胞极化促进肠癌进展，为免疫微环境调控提供新靶点。
+- **CD8与FoxP3双高浸润提示结直肠癌良好预后** ｜ NPJ Precision Oncology · 2026-08 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43120033/)
+  - 揭示Treg预后悖论源于与CD8+T细胞共浸润，提示免疫分型需联合评估CD8/FoxP3，为肠癌免疫治疗分层提供依据。
+- **PRMT5介导代谢重编程驱动乳酸依赖性PD-L1激活与结直肠癌免疫逃逸** ｜ Frontiers in Pharmacology · 2026 · B 级 · 51 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140705/)
+  - 揭示PRMT5通过代谢重编程促进乳酸介导的PD-L1激活与免疫逃逸，为PRMT5高表达肠癌提供联合免疫治疗新靶点。
+- **结直肠癌术后出院患者报告结局与卫生服务结果：RecoverEsupport随机对照试验的次要结局** ｜ medRxiv (预印本) · 2026-12-05 ·  级 · 50 分 · [原文](https://doi.org/10.64898/2026.12.02.26369528)
+  - 数字健康干预可改善结直肠癌术后90天内生活质量，但对恢复质量和卫生服务利用无显著影响，提示需优化干预设计以提升临床价值。
+- **韩国复发或转移性结直肠癌中MSI-H/dMMR的患病率：POSITIVE研究** ｜ Cancer Research and Treatment · 2026-12 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133146/)
+  - 韩国mCRC中MSI-H/dMMR患病率仅2.4%，低于西方人群，提示需扩大检测与免疫治疗可及性以改善该亚组预后。
+- **超声控释纳米杂合益生菌缓解T细胞耗竭与代谢障碍协同免疫治疗** ｜ Science Advances · 2026-12 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43124184/)
+  - 该研究提出超声时空可控的纳米杂合益生菌平台，可缓解T细胞耗竭与代谢抑制，为肠癌及肝转移免疫联合治疗提供新思路。
+- **MMR分层指导直肠癌器官保留的临床决策：疗效评估、监测与挽救治疗** ｜ Clinical & Translational Oncology : Official Publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico · 2026-12 · S 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117686/)
+  - 提出基于MMR状态的直肠癌器官保留分层决策框架，整合MRI、疗效评估与监测，强调ctDNA和侧方淋巴结评估的局限性，为个体化保留策略提供实践指导。
+- **放疗为基础的全新辅助治疗后反应适应性手术管理：从器官保留到挽救治疗** ｜ Translational Cancer Research · 2026-11 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140803/)
+  - 系统阐述TNT后反应适应性手术路径，强调cCR分层、W&W选择标准及挽救能力，为直肠癌器官保留决策提供整合框架。
+- **反义寡核苷酸沉默colibactin mRNA降低大肠杆菌基因毒性** ｜ Nucleic Acids Research · 2026-11 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127790/)
+  - 该研究证明ASO可选择性抑制产colibactin大肠杆菌的基因毒性而不杀灭细菌，为肠癌相关微生物靶向干预提供新策略。
+- **I-III期结肠癌根治术后转移发生率及危险因素：基于人群研究** ｜ European Journal of Surgical Oncology : the Journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2026-11 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126069/)
+  - 该研究揭示MSI状态、CD8密度及腹部急症（尤其穿孔）是结肠癌根治术后转移的独立预后因素，提示需加强早期检测并据此调整治疗策略。
+- **结直肠癌细胞力学与脂质组织的性别差异影响纳米颗粒摄取及化疗反应** ｜ ACS Nano · 2026-11 · S 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122560/)
+  - 揭示性别相关细胞力学与脂质组织差异影响纳米药物摄取和奥沙利铂反应，提示肠癌肝转移纳米治疗需考虑性别因素。
+- **糖基基序的包含序提升比较糖组学敏感性并揭示基序重分布** ｜ Carbohydrate Research · 2026-11 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118846/)
+  - 该研究提出糖基基序的包含序方法，显著提高比较糖组学检测灵敏度，并揭示结直肠癌中α2-3唾液酸化向sialyl Lewis表位重分布，为肠癌糖基生物标志物研究提供新视角。
+- **产colibactin大肠杆菌pks岛在结直肠癌患者中的流行率：系统综述与Meta分析** ｜ Cancer Treatment and Research Communications · 2026-11 · B 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110973/)
+  - 该Meta分析显示pks⁺大肠杆菌在结直肠癌患者与对照人群中流行率无显著差异，提示单纯流行率不足以证明其富集，需纵向和机制研究明确因果。
+- **局部进展期直肠癌新辅助治疗后ypT0-2N0辅助化疗的三参数复合模型：多中心研究** ｜ The Oncologist · 2026-11 · S 级 · 50 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109710/)
+  - 该研究基于LASRE前瞻性队列，构建三参数复合模型（新辅助前CA19-9≥37、临床N2、新辅助后CEA≥5），可识别仅30%高危ypT0-2N0直肠癌患者从辅助化疗显著生存获益，而70%低危患者可安全豁免化疗，为个体化降阶梯治疗提供依据。
+- **老年结直肠癌切除术后死亡率、并发症及居家存活天数：全国性队列研究** ｜ World Journal of Surgery · 2026-12 · S 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43144467/)
+  - 老年结直肠癌择期手术死亡率低且居家天数与年龄无关，急诊手术预后差由生理状态而非年龄驱动，提示年龄不应成为择期手术禁忌。
+- **标注变异性对不同解剖区域影像组学特征一致性的影响** ｜ European Radiology Experimental · 2026-12 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137869/)
+  - 该研究揭示影像组学特征稳定性高度依赖解剖区域和特征类型，高阶特征更稳健，为肠癌肝转移影像组学标准化特征选择提供依据。
+- **64Cu/177Lu标记ABD-VHH纳米抗体靶向PD-L1用于结直肠癌诊疗的临床前评价** ｜ Molecular Pharmaceutics · 2026-12 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137628/)
+  - 该研究开发了靶向PD-L1的纳米抗体放射诊疗平台，在PD-L1阳性肠癌模型中实现无创成像与放射免疫治疗，为肠癌精准诊疗提供新策略。
+- **机器人对比腹腔镜低位直肠癌保肛率的系统综述与Meta分析** ｜ Journal of Robotic Surgery · 2026-12 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133063/)
+  - 观察性研究提示机器人手术提高保肛率，但RCT未证实，提示需以保肛为主要终点的随机试验验证。
+- **FAPI PET/CT在结直肠癌腹膜转移围手术期的价值：前瞻性FAPeCa试验分析** ｜ European Journal of Surgical Oncology : the Journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2026-12 · A 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131913/)
+  - FAPI PET/CT可较好评估腹膜转移肿瘤负荷并术中揭示额外可疑病灶，但病理阳性率有限且未改善预后，提示需更大样本验证其手术决策价值。
+- **SC-DuAT：语义重建与坐标感知细化的双聚合Transformer用于结直肠息肉分割** ｜ IEEE Journal of Biomedical and Health Informatics · 2026-12 · C 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123745/)
+  - 提出双路径Transformer分割网络，提升低对比度息肉边界勾画精度，为结肠镜AI辅助检出提供更稳健方法，但与肝转移直接关联有限。
+- **SPTBN2驱动免疫抑制微环境并介导跨疗法耐药** ｜ Cell Reports. Medicine · 2026-12 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118922/)
+  - 揭示SPTBN2通过重塑免疫抑制微环境介导多种抗癌治疗交叉耐药，为肠癌及肝转移的耐药逆转与免疫联合策略提供新靶点。
+- **肠道菌群联合免疫检查点阻断的代谢重塑机制研究** ｜ Biorxiv : the Preprint Server for Biology · 2026-11 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134266/)
+  - 揭示菌群联合ICB治疗的代谢重塑机制，为肠癌免疫治疗增效提供潜在代谢靶点与菌群干预策略。
+- **美国早发性结直肠癌发病与死亡趋势分歧：1992-2023年龄-时期-队列分析** ｜ Seminars in Oncology · 2026-11 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110717/)
+  - 该研究揭示美国早发性肠癌发病持续上升而死亡增长趋缓，且出生队列效应存在分歧，提示需关注年轻人群风险分层筛查及直肠癌亚部位特异性病因研究。
+- **协变量调整的高维张量分类方法解决异质性** ｜ Bioinformatics (oxford, England) · 2026-11 · C 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108473/)
+  - 提出ReCATCH方法，整合正则化判别分析与岭回归，处理高维张量数据（如医学影像）中的协变量异质性，为肠癌影像分类提供新工具。
+- **下消化道手术并发症的预防：吻合口安全的多模式策略** ｜ Zentralblatt Fur Chirurgie · 2026-10 · S 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113192/)
+  - 系统阐述结直肠吻合口漏的术前-术中-术后全程预防策略，强调标准化多模式安全概念，对降低吻合口漏相关死亡和改善肿瘤预后具有直接临床指导意义。
+- **基于德尔菲共识的CRS+HIPEC组织学特异性教科书肿瘤学结局定义及生存验证** ｜ European Journal of Surgical Oncology : the Journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2026-10 · S 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111145/)
+  - 首次建立跨腹膜表面恶性肿瘤的CRS+HIPEC教科书肿瘤学结局共识定义，并验证其与总生存改善相关，为肠癌腹膜转移围手术期质量评价提供复合指标。
+- **肿瘤免疫治疗临床前模型：体外与离体平台的系统综述** ｜ Cancer Immunology, Immunotherapy : CII · 2026-09 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108235/)
+  - 系统梳理75项免疫肿瘤学体外/离体模型研究，为肠癌及肝转移的免疫微环境建模与免疫治疗临床前验证提供模型选择依据。
+- **上皮细胞Myosin 5b在溃疡性结肠炎和结直肠癌中表达下调** ｜ Frontiers in Gastroenterology (lausanne, Switzerland) · 2026 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140535/)
+  - MYO5B在活动性炎症、异型增生及肠癌中逐步缺失，且其缺失足以促进结肠增殖，为炎症相关肠癌发生提供新机制线索。
+- **微生物组衍生生物标志物用于结直肠癌早期检测的系统综述** ｜ Frontiers in Oncology · 2026 · B 级 · 49 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140412/)
+  - 系统评价微生物组标志物对早期肠癌及癌前病变的诊断价值，为无创早筛提供新思路，但异质性大、标准化不足限制其向肝转移早诊延伸。
+- **基于MRI的手术难度评分EuMaRCS对局部进展期直肠癌生存的预后价值** ｜ Anticancer Research · 2026-12 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132559/)
+  - EuMaRCS评分不仅预测手术难度，还与LARC患者OS/DFS显著相关，提示术前MRI评估可辅助风险分层并指导多学科管理。
+- **冷圈套与热圈套内镜黏膜切除术治疗结直肠息肉：随机对照试验的系统综述与Meta分析** ｜ Cureus · 2026-11 · S 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134869/)
+  - 冷圈套EMR手术时间更短、穿孔风险更低，但大（≥20mm）无蒂息肉复发/残留风险显著增加，提示需按病变大小选择技术并加强内镜监测。
+- **叶酸偶联季铵化壳聚糖/海藻酸钙层层自组装纳米粒：口服靶向基因-免疫协同治疗结直肠癌** ｜ Biomacromolecules · 2026-11 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43124387/)
+  - 该研究开发了一种口服纳米平台，共递送survivin ASO和Mn2+，实现基因-免疫协同治疗，为结直肠癌口服核酸治疗提供新策略，但肝转移应用尚待探索。
+- **结直肠癌管理关键生物标志物的系统综述及多组学研究趋势分析** ｜ Asian Pacific Journal of Cancer Prevention : APJCP · 2026-11 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112008/)
+  - 系统梳理了CRC多组学生物标志物的样本类型、方法与应用关联，为整合多组学发现肝转移相关标志物提供路线图。
+- **结直肠癌腹膜转移术后复发预测：三级淋巴结构、MR1与活化T细胞特征** ｜ Cancer Immunology, Immunotherapy : CII · 2026-11 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111598/)
+  - 该研究揭示MAIT细胞和三级淋巴结构形成与结直肠癌腹膜转移术后腹膜复发延迟相关，为免疫治疗策略提供新靶点，提示局部免疫微环境在腹膜转移中的关键作用。
+- **中国平均风险人群结直肠癌筛查中粪便免疫化学试验阈值的优化** ｜ BMC Cancer · 2026-09 · A 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133319/)
+  - 该研究基于山东13地区近6000人数据，提出25 µg/g为平均风险人群FIT筛查的适宜阈值，可显著降低结肠镜负担，并提示需按地区发病率调整阈值，对优化筛查策略有重要参考价值。
+- **StarTrace：用于个性化医疗的多重类器官替身药物测试平台** ｜ BMC Cancer · 2026-09 · C 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133253/)
+  - 该平台通过克隆条形码多重检测患者类器官对药物的敏感性，绕过耐药遗传机制认知局限，为肠癌个体化治疗选择提供可扩展的定量工具。
+- **1990-2021年全球胃肠道癌症流行病学趋势及行为风险因素分析** ｜ Translational Gastroenterology and Hepatology · 2026 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143742/)
+  - 该研究揭示结直肠癌全球发病率持续上升且年轻化趋势显著，行为风险因素贡献突出，提示肠癌防控需加强戒烟、限酒及饮食干预，尤其关注早发性肠癌。
+- **TLR4与TLR7激动剂联合通过调节肿瘤微环境及颗粒酶介导的细胞毒性抑制结肠癌** ｜ Frontiers in Immunology · 2026 · B 级 · 48 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135283/)
+  - 该研究揭示TLR4/TLR7激动剂联合可重塑结肠癌免疫微环境、增强细胞毒性免疫，为肠癌免疫治疗提供新策略，但肝转移应用需进一步验证。
+- **直肠癌短程放疗联合剂量递增的系统综述** ｜ Clinical and Translational Radiation Oncology · 2027-01 · B 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116137/)
+  - 短程放疗联合剂量递增在直肠癌中可行，可提高完全缓解率且毒性可控，为优化新辅助治疗、减少手术创伤提供依据。
+- **青少年和年轻成人转移性结直肠癌的种族与社会经济生存差异** ｜ Cancer Treatment and Research Communications · 2026-12 · B 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142891/)
+  - 揭示AYA转移性肠癌存在显著种族生存差异，社会经济地位和转移部位影响预后，提示需关注健康公平性并制定针对性干预策略。
+- **机器人自然腔道取标本（NOSE）在结直肠癌中的应用：患者选择、技术、安全性与实施障碍** ｜ Journal of Robotic Surgery · 2026-12 · B 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127150/)
+  - 系统梳理机器人NOSE的循证现状，提示其短期安全可行但长期肿瘤学证据不足，需多中心RCT验证，对肠癌微创手术选择有参考价值。
+- **人工智能辅助内镜影像预测黏膜下结直肠癌淋巴结转移** ｜ Diseases of the Colon and Rectum · 2026-12 · C 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116828/)
+  - 深度学习模型基于常规内镜影像可识别多数淋巴结转移的黏膜下结直肠癌，但区分度中等且存在漏诊，提示需进一步验证以辅助术前决策。
+- **加速康复外科对微创结直肠癌术后患者报告恢复质量的影响** ｜ Surgical Endoscopy · 2026-11 · A 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113819/)
+  - ERAS可改善微创结直肠癌术后早期患者主观恢复质量并缩短住院时间，提示应以患者报告结局补充传统围术期评价，并关注肝转移手术场景的推广。
+- **机器人对比腹腔镜吻合器在直肠癌手术直肠离断中的系统评价与Meta分析** ｜ Journal of Robotic Surgery · 2026-11 · B 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108259/)
+  - 机器人关节吻合器可能降低直肠离断后吻合口漏风险，但证据确定性低，需大样本同期对照验证；对肝转移研究提示原发灶手术质量影响后续治疗。
+- **循环代谢物与乳腺癌、前列腺癌、肺癌及结直肠癌发病风险的关联：HUNT与UK Biobank前瞻性队列研究** ｜ BMC Cancer · 2026-09 · A 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133252/)
+  - 在大型前瞻性队列中未发现循环代谢物与结直肠癌发病的明确关联，提示代谢标志物用于肠癌预防的价值有限，需聚焦肝转移等特定阶段。
+- **化疗前焦虑-睡眠障碍表型与结直肠癌患者细胞免疫及生活质量的相关性：皮质醇和IL-6的统计中介作用** ｜ Neuroimmunomodulation · 2026-09 · A 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109515/)
+  - 揭示化疗前焦虑-睡眠症状簇通过皮质醇/IL-6介导免疫抑制与生活质量下降，提示肠癌治疗前需关注心理神经免疫干预。
+- **代谢靶向治疗通过调控Wnt/β-catenin信号通路抑制结直肠癌细胞增殖与迁移** ｜ Oncology Research · 2026 · B 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141547/)
+  - 该研究揭示代谢靶向治疗通过促使β-catenin核外移、抑制Wnt通路活性来抑制肠癌细胞增殖迁移，为肠癌（含肝转移）提供了靶向Wnt/代谢交叉的新策略。
+- **FIT在结直肠癌筛查、症状患者及缺铁性贫血中的优化应用** ｜ Science Progress · 2026 · B 级 · 47 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123171/)
+  - FIT是结直肠癌筛查和分诊的核心工具，阈值选择需平衡敏感性与结肠镜资源；未来应探索风险分层模型及在缺铁性贫血等高危人群中的整合应用。
+- **大语言模型在结直肠外科决策中的表现与安全性：一项盲法专家评估** ｜ Langenbeck's Archives of Surgery · 2026-12 · C 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137747/)
+  - 该研究通过盲法专家评估揭示不同大语言模型在结直肠外科决策中的表现差异及关键安全错误风险，提示临床整合前需领域特异性验证与专家监督。
+- **青少年和年轻成人癌症风险因素的范围综述（2014-2024）** ｜ Journal of the National Cancer Institute · 2026-12 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137469/)
+  - 该综述系统梳理了AYA癌症（含结直肠癌）的风险因素，强调家族史、肥胖和HIV免疫抑制的作用，提示肠癌早发风险需关注代谢和免疫因素，但生活方式和早期暴露研究不足。
+- **代谢共病与45-54岁成人结直肠癌筛查完成率：回顾性队列研究** ｜ American Journal of Preventive Medicine · 2026-12 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126335/)
+  - 该研究发现代谢共病负担越重，45-54岁人群首次肠癌筛查完成率越低，提示需针对该人群优化筛查策略以弥补预防缺口。
+- **靶向CD155的双特异性抗体武装T细胞增强实体瘤细胞毒性** ｜ European Journal of Pharmacology · 2026-12 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112953/)
+  - CD155在结直肠癌等多种实体瘤中高表达，CD155双抗武装T细胞可增强抗肿瘤活性，为肠癌免疫治疗提供新靶点与策略。
+- **直肠癌术后住院时间与再入院的术者层面差异：多中心队列研究** ｜ Surgery · 2026-11 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125946/)
+  - 即使采用ERAS标准化，术者因素对住院时间影响虽可检测但临床意义有限，且未发现与再入院负相关，提示需关注客观出院标准而非术者身份。
+- **分级键编程实现可注射肿瘤响应水凝胶的三相化疗** ｜ Molecular Pharmaceutics · 2026-11 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43124158/)
+  - 该研究通过正交键断裂实现扩散、氧化还原触发和水解三阶段药物释放，为结直肠癌局部化疗提供时空可控新策略，但需临床验证。
+- **基于流式细胞术与分选量化癌细胞不对称分裂的方法** ｜ Bio-protocol · 2026-11 · C 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122009/)
+  - 该研究提供了一种高通量、可扩展的流式细胞术方案，用于量化癌细胞分裂时组分的不对称分配，克服了传统成像的低通量局限，为研究结直肠癌表型异质性及肝转移中的细胞可塑性提供了新工具。
+- **单细胞与批量转录组学揭示结直肠癌免疫-端粒生物标志物** ｜ Plos One · 2026 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138407/)
+  - 该研究识别了端粒相关免疫生物标志物并构建预后模型，为结直肠癌（含肝转移）的预后分层和靶向治疗提供了新思路。
+- **南非与津巴布韦乳腺癌、宫颈癌及结直肠癌诊断分期多中心横断面研究** ｜ PLOS Global Public Health · 2026 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138206/)
+  - 该研究揭示社会经济剥夺、症状认知及诊断延迟与晚期结直肠癌诊断相关，提示在资源有限地区需针对高危人群优化早期诊断路径以改善肠癌预后。
+- **系统营养炎症状态及其动态变化预测局部晚期MSS/pMMR结直肠癌新辅助免疫治疗疗效** ｜ Frontiers in Oncology · 2026 · B 级 · 46 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122222/)
+  - 动态ΔALI可独立预测MSS/pMMR肠癌新辅助免疫治疗疗效，提示营养炎症状态动态监测有助于筛选获益人群，为个体化治疗决策提供参考。
+- **拷贝数驱动COX19促进结直肠癌生长并作为奥美沙坦潜在治疗靶点** ｜ Annals of Gastroenterological Surgery · 2027-01 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135810/)
+  - 揭示COX19扩增驱动肠癌生长并筛选出奥美沙坦为潜在靶向药物，为肠癌精准治疗提供新候选，但尚需体内及临床验证。
+- **严重精神疾病患者结直肠癌诊断时播散、肿瘤治疗及死亡率：新南威尔士州队列研究** ｜ The Australian and New Zealand Journal of Psychiatry · 2026-12 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142257/)
+  - 严重精神疾病患者结直肠癌诊断时远处转移风险更高、治疗机会更少、全因死亡率更高，提示需关注该弱势群体的癌症早诊与公平治疗。
+- **多功能纳米配位聚合物整合固有RNA感知与双免疫检查点阻断增强放疗抗肿瘤免疫** ｜ Advanced Science (weinheim, Baden-wurttemberg, Germany) · 2026-12 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130568/)
+  - 该纳米平台将TLR3激动剂与CD47/PD-L1双阻断整合，为放疗联合免疫治疗提供新策略，对肠癌及肝转移的免疫增敏具有转化启示。
+- **Immunometabolic Nanoprogramming Restores Macrophage Phagocytosis Through Lactate Suppression and Hippo-CD24 Checkpoint Editing for Enhanced Sono-Immunotherapy.** ｜ Advanced Science (weinheim, Baden-wurttemberg, Germany) · 2026-12 · C 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128173/)
+  - Immunotherapy is often limited by the immunosuppressive tumor microenvironment (TME), where tumor-associated macrophages (TAMs) predominantly exhibit a protumor (M2-like) phenotype…
+- **围手术期免疫检查点抑制剂在MSS结直肠癌三个治疗窗口的时机策略评述** ｜ Critical Reviews in Oncology/hematology · 2026-12 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126427/)
+  - 系统评述MSS结直肠癌围手术期免疫治疗时机策略，提出新辅助、辅助及寡转移转化三个窗口，为肝转移免疫联合治疗时机选择提供理论框架。
+- **温度不敏感光子集成生物传感器用于贝伐珠单抗无标记治疗药物监测** ｜ ACS Sensors · 2026-12 · C 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123950/)
+  - 该研究开发了温度不敏感的光子生物传感器，可在血浆中无标记定量贝伐珠单抗，为肠癌抗血管生成治疗的治疗药物监测提供了新工具。
+- **基于bulk与单细胞RNA测序探索结直肠癌氨死亡相关基因机制** ｜ FASEB Journal : Official Publication of the Federation of American Societies for Experimental Biology · 2026-12 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123112/)
+  - 该研究构建了氨死亡相关基因预后模型并揭示髓系细胞的关键调控作用，为肠癌预后分层和靶向氨死亡通路提供新思路，但肝转移相关性未明确。
+- **CT在结肠癌术前风险分层中的局限性：基于前瞻性随机试验的回顾性分析** ｜ Scandinavian Journal of Surgery : SJS : Official Organ for the Finnish Surgical Society and the Scandinavian Surgical Society · 2026-12 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116488/)
+  - CT对结肠癌高危特征（尤其是肿瘤沉积和淋巴结转移）识别准确性不足，提示需结合其他影像或分子手段优化术前风险分层，以指导肝转移防治策略。
+- **CRNDE在消化道肿瘤中的作用：从机制到靶向治疗** ｜ Journal of Biochemical and Molecular Toxicology · 2026-12 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115001/)
+  - 系统综述CRNDE在消化道肿瘤中的致癌机制与液体活检价值，提示其作为肠癌无创诊断/预后标志物及治疗靶点的潜力，但临床转化尚早。
+- **墨西哥结直肠癌风险分层筛查：亚太结直肠筛查评分验证及结肠镜检查效率启示** ｜ JCO Global Oncology · 2026-11 · A 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112539/)
+  - APCS评分在墨西哥人群中验证可有效分层结直肠肿瘤风险，提高结肠镜检查效率，为资源有限地区提供风险分层筛查策略。
+- **1990-2023年中国消化道肿瘤负担变化：趋势、危险因素与肝癌病因的国家级比较分析** ｜ Clinics and Research in Hepatology and Gastroenterology · 2026-11 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110246/)
+  - 该研究揭示中国结直肠癌年龄标化发病率和患病率持续上升，而胃癌等死亡率下降，提示肠癌防控需加强早期筛查和危险因素干预。
+- **基于微信的自我关怀干预对直肠癌保肛术后患者的随机对照试验** ｜ Journal of Medical Internet Research · 2026-11 · A 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109385/)
+  - 数字自我关怀干预可改善直肠癌保肛术后患者心理社会结局，提示应关注肠癌幸存者心理支持，但肝转移相关性弱。
+- **新辅助免疫治疗后淋巴结清扫数目增多与结直肠癌术后复发风险增加相关** ｜ BMC Cancer · 2026-09 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43120437/)
+  - 该研究提示新辅助免疫治疗下淋巴结清扫数目≥20与更差RFS相关，挑战常规清扫理念，需重新评估TDLN在免疫治疗中的免疫保护作用。
+- **乳酸化修饰在肿瘤放化疗中的新兴视角与前景** ｜ Journal of Zhejiang University. Science. B · 2026-09 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115090/)
+  - 综述揭示乳酸化修饰连接代谢与表观遗传，调控肠癌放化疗抵抗，提示靶向乳酸化增敏治疗及肝转移微环境干预的新策略。
+- **结肠癌局部区域复发转诊模式及三级医疗对预后影响** ｜ Techniques in Coloproctology · 2026-09 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108256/)
+  - 结肠癌局部区域复发转诊主要由腹膜复发驱动，但三级与非三级医院治愈性治疗后生存无差异，提示需优化MDT讨论而非集中转诊。
+- **去泛素化酶在结直肠癌中的分子机制与治疗机遇** ｜ Oncology Research · 2026 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141573/)
+  - 系统梳理DUBs在肠癌进展、转移及耐药中的多维度作用，为靶向DUBs联合治疗及生物标志物分层提供理论框架。
+- **葡萄牙北部结直肠癌筛查路径的事件日志重建：一项观察性过程挖掘研究** ｜ Frontiers in Oncology · 2026 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135049/)
+  - 该研究利用过程挖掘技术揭示FIT阳性后结肠镜检查延迟严重（中位109天，仅8.7%在45天内完成），提示需优化筛查路径衔接与实时监测以提升肠癌早期诊断效率。
+- **整合位点分辨基因组学揭示白细胞端粒长度与结肠癌易感性的独特遗传关联** ｜ Journal of Cancer · 2026 · B 级 · 45 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129660/)
+  - 该研究通过跨性状后GWAS框架解析LTL与结肠癌的共享遗传结构，定位12q24.33等位点及候选基因，为肠癌遗传易感性机制与风险分层提供新线索。
+- **含NSAID配体的金(I)硫醇盐多靶点衍生物抗结肠癌研究** ｜ Journal of Medicinal Chemistry · 2026-12 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129933/)
+  - 该研究开发的金(I)-NSAID衍生物通过多靶点机制诱导免疫原性细胞死亡，为结直肠癌免疫化疗提供新候选药物，提示肝转移治疗潜在应用。
+- **美国年轻结直肠癌死亡导致的未来收入损失分析** ｜ Journal of the National Cancer Institute · 2026-12 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122659/)
+  - 年轻结直肠癌死亡虽仅占8.9%，却造成18.2%寿命损失和38.2%收入损失，提示早筛和预防的经济价值巨大。
+- **RAB38通过调控STAT3通路介导结直肠癌细胞铁死亡与免疫逃逸** ｜ Journal of Biochemical and Molecular Toxicology · 2026-12 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108830/)
+  - 揭示RAB38-STAT3轴调控铁死亡与免疫逃逸的新机制，为结直肠癌预后标志物及联合免疫治疗提供潜在靶点。
+- **体力活动与消化系统癌症风险的非线性关联：性别与吸烟特异性分析** ｜ Digestive Diseases (basel, Switzerland) · 2026-11 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117764/)
+  - 大样本队列揭示体力活动与消化系统癌症风险呈U型关联，久坐及高频活动均增加结直肠癌风险，提示运动干预需适度并考虑性别与吸烟状态。
+- **G20国家结直肠癌负担1990-2023年综合分析及2030年预测：GBD 2023研究** ｜ Digestive Diseases (basel, Switzerland) · 2026-11 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117757/)
+  - 揭示G20国家结直肠癌绝对负担持续增长且年轻化趋势，提示需强化饮食干预和筛查覆盖，对肝转移高危人群的早期识别有公共卫生启示。
+- **结直肠癌与胃癌中微生物组织、生物膜结构及微生物-宿主互作** ｜ Infectious Agents and Cancer · 2026-09 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114454/)
+  - 强调肿瘤微生物研究需区分DNA信号与空间结构化生物膜，为肠癌肝转移微生态干预提供新视角。
+- **局部进展期直肠癌新辅助放化疗后术后监测策略研究** ｜ BMC Cancer · 2026-08 · B 级 · 44 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114202/)
+  - 揭示不同病理分期复发风险曲线差异，尤其III期双峰复发提示术后2年后仍需警惕，为个体化监测方案提供依据。
+- **机器人结肠癌根治术中吻合器击发时加固吻合线可减少术后便血：多中心倾向性评分匹配研究** ｜ Annals of Gastroenterological Surgery · 2027-01 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135342/)
+  - 该研究提示机器人结肠癌腔内吻合时第三枪击发处加固吻合线可降低术后便血风险，为优化吻合技术、减少吻合口出血并发症提供了循证线索。
+- **MAFG在人类恶性肿瘤中的分子机制与治疗机会** ｜ Medical Oncology (northwood, London, England) · 2026-12 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142564/)
+  - 系统梳理MAFG作为情境依赖性转录调控节点的机制，强调结直肠癌中MAFG-BACH1-CHD8-DNMT3B抑制复合物，为靶向该复合物治疗肠癌提供理论依据。
+- **ATG4B的S-亚硝基化介导自噬损伤促进结直肠癌进展** ｜ Journal of Biochemical and Molecular Toxicology · 2026-12 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142262/)
+  - 揭示ATG4B Cys74/78位S-亚硝基化导致其降解和自噬抑制，促进肠癌进展，为肠癌提供潜在生物标志物和治疗靶点。
+- **六组氨酸-金属组装体共载葡萄糖氧化酶与瑞舒伐他汀增强铁死亡治疗结直肠癌** ｜ Iscience · 2026-12 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141036/)
+  - 该研究构建的纳米组装体通过协同诱导铁死亡增强结直肠癌疗效，为靶向铁死亡通路及联合他汀类药物提供新策略，但肝转移应用尚待验证。
+- **Elesclomol通过铜死亡及破坏胞质分裂桥抑制结肠癌并增强放疗敏感性** ｜ Histology and Histopathology · 2026-12 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128155/)
+  - 揭示Elesclomol通过铜死亡、破坏胞质分裂桥及抑制EGFR/HER2-AKT通路增强伊立替康和放疗敏感性，为高CIN结直肠癌的化疗-放疗联合策略提供机制基础。
+- **机器人完整结肠系膜切除联合中央血管结扎治疗右半结肠癌的肿瘤学结局、可重复性与学习曲线：叙述性综述** ｜ Journal of Robotic Surgery · 2026-12 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117454/)
+  - 机器人CME/CVL在右半结肠癌中安全可行，但长期生存获益未证实；需标准化病理评估和随机试验验证其相对于腹腔镜CME的价值。
+- **人工智能引导直肠癌手术盆腔自主神经保留：技术性能、临床转化与领域批判性再评估** ｜ Indian Journal of Surgical Oncology · 2026-11 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143769/)
+  - 该综述系统评估了AI在直肠癌手术神经保留中的技术性能与临床转化现状，指出虽技术精度高但缺乏患者功能结局的随机证据，提示未来需以IONM为基准开展多中心RCT验证。
+- **超越DNA嵌入：发现具有抗迁移活性的1,8-萘酰亚胺衍生物用于结直肠癌** ｜ RSC Medicinal Chemistry · 2026-11 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122031/)
+  - 该研究开发了不嵌入DNA的新型萘酰亚胺衍生物3f，通过抑制迁移和克隆形成展现抗结直肠癌活性，为肝转移防治提供候选化合物。
+- **Sirtuin-2抑制剂治疗错配修复缺陷结直肠无蒂锯齿状病变的回顾性匹配队列研究** ｜ Journal of Visualized Experiments : Jove · 2026-11 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116924/)
+  - AGK2在MLH1缺陷SSL中诱导MLH1/PMS2再表达并降低复发，提示表观遗传靶向治疗可能成为锯齿状通路病变的新策略，但需前瞻性验证。
+- **葡萄牙COVID-19疫情对癌症诊断影响的地区差异：中断时间序列分析** ｜ Cancer Causes & Control : CCC · 2026-11 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111660/)
+  - COVID-19疫情导致葡萄牙癌症诊断率显著下降，结肠癌降幅最大（-25%），且与社会经济弱势地区相关，提示肠癌筛查和诊断资源需向弱势地区倾斜。
+- **智能数字化监测在结直肠癌营养管理中的应用：系统综述与Meta分析** ｜ JMIR Mhealth and Uhealth · 2026-11 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108516/)
+  - 智能监测或可改善结直肠癌患者营养状态，但证据质量低且集中于中国，需多中心RCT验证其对肝转移等亚组的影响。
+- **RUNX3在肿瘤化疗耐药中的作用：调控机制与治疗机遇** ｜ Cancer Cell International · 2026-09 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108021/)
+  - 系统阐述RUNX3通过凋亡、药物外排、EMT等通路调控化疗耐药，为肠癌及肝转移的耐药逆转提供潜在靶点与生物标志物。
+- **牙周炎作为结直肠癌术后并发症的潜在放大因素：证据梯度与异位定植-炎症放大轴机制** ｜ Frontiers in Cellular and Infection Microbiology · 2026 · B 级 · 43 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135351/)
+  - 本文提出牙周炎可能通过异位定植-炎症放大轴加剧结直肠癌术后并发症，提示围手术期口腔评估与护理或可成为优化新靶点，但需前瞻性队列验证。
+- **PATH-RECT：基于突变测试的直肠癌治疗路径不确定性推理软件验证** ｜ The International Journal of Medical Robotics + Computer Assisted Surgery : MRCAS · 2026-12 · C 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139769/)
+  - 该研究通过突变测试揭示直肠癌AI认知架构的盲点，强调软件验证不能替代临床证据，为肠癌AI工具的安全评估提供方法学参考。
+- **机械引导的多指标评价与优化圈套器类工具** ｜ Medical Engineering & Physics · 2026-12 · C 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133842/)
+  - 该研究建立多指标评价体系，解耦圈套器切割过程，为优化冷圈套息肉切除术工具提供力学指导，有望提高结直肠小息肉完全切除率。
+- **基于数据驱动心理社会分型的靶向与定制信息促进意大利坎帕尼亚癌症筛查参与：随机对照试验方案** ｜ JMIR Research Protocols · 2026-12 · A 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131520/)
+  - 该RCT方案利用心理社会分型定制信息提升结直肠癌筛查参与率，为肠癌筛查依从性干预提供了可扩展的行为学策略，但对肝转移研究启示有限。
+- **细胞骨架与质膜生物力学互作：AFM与FLIM在结直肠癌细胞中的研究** ｜ Cell Biology International · 2026-12 · B 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130480/)
+  - 揭示细胞骨架机械信号可在15分钟内传递至质膜并降低膜微黏度，为靶向力学特性抑制结直肠癌迁移提供新思路。
+- **美国政治环境与癌症生存关系再分析：SEER-Medicare队列研究** ｜ The Oncologist · 2026-12 · B 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130458/)
+  - 研究揭示县级政治倾向与癌症生存差异实由社会经济和结构性不平等介导，提示肠癌预后研究需精细控制混杂因素，避免生态学谬误。
+- **异甘草素通过激活HMOX1介导的铁死亡克服TP53敲除结直肠癌细胞的5-FU耐药** ｜ Chinese Journal of Integrative Medicine · 2026-12 · B 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43120167/)
+  - 该研究揭示天然化合物ISL靶向HMOX1诱导铁死亡，为TP53突变/缺失型肠癌的5-FU耐药提供了潜在增敏策略，提示铁死亡诱导可作为克服耐药的转化方向。
+- **分层稀疏注意力框架实现生物细胞高效分类** ｜ Computer Methods and Programs in Biomedicine · 2026-11 · C 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118694/)
+  - 该框架仅处理11.7-16.2%像素即达高精度，为肠癌细胞图像高通量分类提供轻量方案，但尚需肝转移等临床场景验证。
+- **结直肠癌高危人群健康促进生活方式量表的开发与验证** ｜ BMC Public Health · 2026-09 · C 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127402/)
+  - 开发了针对结直肠癌高危人群的健康促进生活方式量表，为行为干预和风险评估提供工具，但需进一步验证。
+- **脂质体布比卡因与罗哌卡因用于腹腔镜结直肠切除术TAP阻滞对术后阿片类药物用量的随机对照研究** ｜ Perioperative Medicine (london, England) · 2026-09 · A 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114565/)
+  - 脂质体布比卡因在TAP阻滞中虽统计学减少阿片用量和疼痛评分，但未达临床意义阈值，提示其常规替代罗哌卡因证据不足，需进一步验证住院时间获益。
+- **MRD在欧盟的研究进展与展望：胃肠肿瘤分子残留病专刊** ｜ Gastroenterology Report · 2026-02 · B 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115759/)
+  - 系统梳理ctDNA-MRD在胃肠肿瘤中的技术路线与欧盟临床转化现状，为肠癌术后复发监测及肝转移早期干预提供方向。
+- **口腔-肠道微生物组在结直肠腺瘤进展中的动态变化及临床关联** ｜ Frontiers in Cellular and Infection Microbiology · 2026 · B 级 · 42 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121562/)
+  - 揭示口腔-肠道微生物跨生态位演替与腺瘤进展相关，为肠癌早期无创筛查提供微生物标志物基础。
+- **缺氧限制结直肠癌类器官中LRIG1蛋白积累而不影响mRNA诱导** ｜ Biochemical and Biophysical Research Communications · 2026-12 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143048/)
+  - 揭示缺氧通过溶酶体途径降解LRIG1蛋白，提示靶向LRIG1诱导策略在缺氧肿瘤微环境中可能受限，对肠癌治疗开发有警示意义。
+- **多组学解析珍稀草药齿瓣延胡索抗结直肠癌活性及EGR1/PTEN/AKT通路机制** ｜ Journal of Ethnopharmacology · 2026-12 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132285/)
+  - 该研究通过多组学揭示齿瓣延胡索通过EGR1/PTEN/AKT通路抑制结直肠癌，为天然产物抗CRC药物开发提供候选分子和机制依据，但尚需临床前药效与安全性验证。
+- **结直肠癌鞘脂与糖鞘脂代谢失调的多机制汇聚** ｜ Biochimica et Biophysica Acta. Molecular and Cell Biology of Lipids · 2026-12 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126357/)
+  - 揭示CRC中鞘脂/糖鞘脂代谢广泛失调源于底物供应、转运及高尔基体功能等多层次重编程，为诊断标志物和靶向治疗提供新思路。
+- **iMATE：个体化代谢物关联拓扑事件检测结直肠癌代谢重塑** ｜ Journal of Proteome Research · 2026-11 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125403/)
+  - 提出个体化代谢网络拓扑分析方法，可发现差异丰度分析遗漏的代谢物及关联事件，为肠癌代谢重编程研究提供新工具与候选标志物。
+- **基于LightGBM的危重结直肠癌患者28天预后模型开发与多中心验证** ｜ BMC Cancer · 2026-09 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43120441/)
+  - 该研究构建了ICU危重结直肠癌患者28天死亡风险的LightGBM预测模型，内部验证表现良好但外部验证衰减明显，提示模型泛化能力有限，需在肠癌肝转移等特定亚群中进一步验证与优化。
+- **⁶⁸Ga-FAPI-04 PET/CT与MRI用于直肠癌分层术前TNM分期的诊断效能比较** ｜ BMC Medical Imaging · 2026-09 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114154/)
+  - 该研究头对头比较FAPI PET/CT与MRI在直肠癌术前分期中的价值，提示PET/CT在N分期及远处转移检出上具优势，TLU等定量参数可辅助T分期，为肝转移筛查与精准分期提供新思路。
+- **血清代谢组学揭示结直肠癌苯丙氨酸与肉碱相关脆弱性** ｜ NPJ Systems Biology and Applications · 2026-08 · B 级 · 41 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126916/)
+  - 血清代谢标志物组合可高精度区分结直肠癌，并揭示苯丙氨酸/肉碱相关代谢脆弱性，为肠癌无创诊断和代谢靶向治疗提供新线索。
+- **结直肠癌微创与开放手术患者报告结局的混合方法研究** ｜ Annals of African Medicine · 2026-12 · A 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143575/)
+  - 微创结直肠手术在患者报告结局和康复体验上优于开放手术，支持在临床适宜时更广泛地采用微创技术，并为肝转移手术方式选择提供患者视角依据。
+- **tRNA衍生小RNA调控MAPK信号轴在人类疾病中的机制与转化前景** ｜ Medical Science Monitor : International Medical Journal of Experimental and Clinical Research · 2026-12 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140265/)
+  - 综述揭示tsRNAs通过调控MAPK通路影响结直肠癌等疾病进展，为肠癌肝转移提供潜在生物标志物与靶向治疗新思路。
+- **苯乳酸通过cGAS-STING通路连接DNA损伤与结直肠癌细胞炎症基因表达** ｜ Naunyn-schmiedeberg's Archives of Pharmacology · 2026-12 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113795/)
+  - 揭示P. micra代谢物苯乳酸经AHR依赖DNA损伤激活cGAS-STING炎症信号，为肠道菌群代谢物驱动结直肠癌炎症微环境提供机制线索。
+- **LINC00892通过调控免疫微环境抑制结直肠癌转移** ｜ Translational Cancer Research · 2026-11 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141215/)
+  - 揭示LINC00892抑制结直肠癌转移并与抗肿瘤免疫通路相关，为转移性CRC提供潜在治疗靶点及免疫相关生物标志物。
+- **甲基转移酶样蛋白3的结构、生物学功能及其在肿瘤免疫逃逸与治疗中的作用** ｜ Journal of Translational Medicine · 2026-09 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127520/)
+  - 系统梳理METTL3在肿瘤免疫逃逸中的机制，为肠癌（含肝转移）免疫治疗靶点开发与联合策略提供理论依据。
+- **AI增强结直肠癌MDT一致性建模的前瞻性评估：性能、可解释性与预算影响** ｜ International Journal of Colorectal Disease · 2026-09 · A 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127093/)
+  - 常规MDT数据可高精度预测结直肠癌MDT决策，并提供可解释特征与预算影响，提示AI可作为MDT分诊支持工具而非自主决策系统，需多中心验证。
+- **经肛内镜微创手术三十年单中心经验：疗效演变与麻醉方式优化** ｜ Techniques in Coloproctology · 2026-09 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113824/)
+  - 该研究证实TEM/TEO在直肠肿瘤局部切除中安全有效，R0切除率高、并发症少，且脊髓麻醉和技术的改进缩短了住院时间，支持其在器官保留策略中的持续应用。
+- **直肠癌肠道菌群特征及其与诊断和治疗的相关性研究** ｜ Applied Microbiology and Biotechnology · 2026-09 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108218/)
+  - 该研究揭示了直肠癌患者肠道菌群失调特征及治疗后部分重塑但未恢复健康状态，提示菌群标志物联合机器学习或可辅助无创诊断与疗效监测。
+- **早发性与平均发病年龄结直肠癌患者I期匹配及非匹配治疗结局比较** ｜ NPJ Precision Oncology · 2026-08 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132845/)
+  - 早发性肠癌对分子匹配治疗应答率更高，提示年龄分层治疗策略潜力，但PFS无差异需进一步验证。
+- **RFC1、RPA1和POLE表达特征刻画结直肠癌临床行为与免疫微环境** ｜ Journal of Cancer · 2026 · B 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129215/)
+  - 该研究揭示复制相关基因RFC1、RPA1、POLE在结直肠癌中的预后及免疫微环境关联，提示RFC1作为预后标志物、RPA1与免疫活化相关，为肠癌生物标志物研究提供新线索。
+- **活细胞成像技术观察结肠癌类器官与肿瘤相关成纤维细胞及T细胞共培养模型用于免疫治疗研究** ｜ Methods in Cell Biology · 2026 · C 级 · 40 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43119550/)
+  - 该研究建立了一种人源化3D共培养模型，可实时评估免疫细胞杀伤效果，为肠癌免疫治疗临床前评价提供了更接近体内微环境的平台。
+- **抗性淀粉在慢性代谢性疾病防治中的生理机制与当前应用综述** ｜ International Journal of Biological Macromolecules · 2026-12 · B 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43144771/)
+  - 系统梳理抗性淀粉的代谢调控机制与应用，虽大型试验显示对结直肠癌预防效果有限，但提示需结合菌群分型开展个体化干预研究。
+- **提高下一代多靶点粪便DNA检测用于结直肠癌筛查的预算与临床影响：美国支付方视角** ｜ Journal of Medical Economics · 2026-12 · C 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143643/)
+  - 模型显示小幅提升下一代mt-sDNA筛查比例可节省支付方成本、缓解结肠镜资源压力并维持筛查获益，为优化肠癌筛查资源配置提供依据。
+- **双识别激活CRISPR-Cas12a电路用于检测具核梭杆菌浸润肿瘤** ｜ Talanta · 2026-12 · C 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138939/)
+  - 该研究开发了基于RCA-CRISPR的双识别生物传感平台，可高特异性检测具核梭杆菌感染的结直肠癌细胞，为肠癌无创筛查和分子诊断提供了新工具，并提示细菌感染水平定量在肠癌精准诊疗中的潜在价值。
+- **美国转移性癌症患者人数更新：基于人群的估算** ｜ Journal of the National Cancer Institute · 2026-12 · B 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116584/)
+  - 转移性癌症生存者持续增加，肠癌肝转移长期生存者需求凸显，提示需加强随访体系和姑息治疗资源配置。
+- **右半结肠癌错配修复状态：盲肠定位的独立预测作用** ｜ Prilozi (makedonska Akademija Na Naukite I Umetnostite. Oddelenie Za Medicinski Nauki) · 2026-11 · B 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43124130/)
+  - 盲肠癌dMMR比例显著更高且为独立预测因子，提示右半结肠癌需按亚部位精细分层，对免疫治疗选择和肝转移风险评估有潜在启示。
+- **双层探测器光谱CT细胞外容积预测结直肠癌壁外静脉侵犯的探索性研究** ｜ Clinical Radiology · 2026-11 · B 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112713/)
+  - 双层探测器光谱CT衍生的ECV是预测结直肠癌壁外静脉侵犯的独立危险因素，为术前无创风险分层提供新影像标志物，辅助肝转移风险决策。
+- **TAF15在多系统炎症性疾病及肿瘤中的机制研究进展** ｜ Frontiers in Immunology · 2026 · B 级 · 39 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121637/)
+  - 系统综述TAF15在炎症与多种肿瘤（含结直肠癌）中的调控作用，提示其作为潜在生物标志物与治疗靶点，但肠癌/肝转移直接证据有限，需进一步验证。
+- **四面体DNA框架旗杆探针电化学检测并释放结直肠癌循环肿瘤细胞** ｜ Analytical Methods : Advancing Methods and Applications · 2026-12 · C 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43134076/)
+  - 该研究构建DNA框架电化学传感器，实现CRC循环肿瘤细胞高灵敏捕获、检测与无损释放，为液体活检及肝转移早期预警提供新技术思路。
+- **结直肠癌三个队列中基因特异性突变模式与突变特征分析** ｜ Anticancer Research · 2026-12 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132568/)
+  - 揭示结直肠癌突变特征具有基因特异性，提示突变过程与选择压力共同塑造突变图谱，为基于突变特征的精准分型及肝转移机制研究提供新视角。
+- **Bardoxolone Methyl通过JNK激活和自噬相关变化降低结直肠癌细胞活力** ｜ Anticancer Research · 2026-12 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132546/)
+  - 该研究揭示CDDO-Me在结直肠癌细胞中通过JNK激活和自噬相关机制抑制细胞活力和迁移，为肠癌治疗提供潜在靶点，但需进一步验证JNK特异性因果关系。
+- **多基因风险评分及累积基因型效应与台湾人群结直肠癌风险相关** ｜ Anticancer Research · 2026-12 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132532/)
+  - 在台湾人群中验证了结直肠癌易感变异及两个良性结肠肿瘤多基因评分，并揭示累积风险等位基因的加性效应，为肠癌遗传风险评估提供依据。
+- **miR-205抑制黑色素瘤侵袭的转录组与蛋白质组学特征** ｜ Journal of Cellular and Molecular Medicine · 2026-12 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108361/)
+  - 该研究虽聚焦黑色素瘤，但miR-205在结肠癌中已知抑制转移，其多组学解析为肠癌肝转移的miRNA治疗靶点提供交叉验证线索。
+- **空间通路与化学类别分析（SPCCA）用于质谱成像数据的功能模式探索** ｜ Journal of the American Society for Mass Spectrometry · 2026-11 · C 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125321/)
+  - SPCCA将通路与化学分类整合到质谱成像空间代谢组学，提升结直肠癌组织代谢异质性解析能力，为肝转移代谢重编程研究提供新工具。
+- **超越菌群失调：SCIM轴整合细菌可溶性与胞外囊泡信号的功能框架** ｜ Frontiers in Immunology · 2026 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141208/)
+  - 提出SCIM轴（短链脂肪酸、黏液调控、免疫调节、黏膜完整性）整合细菌可溶性与胞外囊泡信号，为肠癌黏膜功能状态提供可检验框架，启示肝转移微生态研究。
+- **天然产物作为circRNA调节剂在癌症中的机制与治疗前景** ｜ Oncology Research · 2026 · B 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141164/)
+  - 系统梳理天然产物通过circRNA调控肠癌等恶性肿瘤的因果证据，为肠癌肝转移的circRNA靶向干预提供新思路。
+- **饮食炎症指数与卵巢癌发病及特异性死亡的前瞻性队列分析** ｜ Frontiers in Nutrition · 2026 · A 级 · 38 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121317/)
+  - 在PLCO队列中，饮食炎症指数与卵巢癌发病及死亡均无显著关联，提示饮食炎症潜能并非卵巢癌主要风险因素；对肠癌研究而言，该阴性结果可作方法学参照，但直接启示有限。
+- **获益感与创伤后成长和长期癌症幸存者全因死亡率的关联：德国前瞻性人群队列研究** ｜ Psycho-oncology · 2026-12 · A 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43144456/)
+  - 总体获益感/创伤后成长未显示生存获益，但创伤后成长中“珍惜生活”维度与全因死亡率独立相关，提示心理适应特定维度或具预后价值，值得在肠癌及肝转移人群中验证。
+- **经肛全直肠系膜切除联合延迟结肠肛管吻合治疗低位直肠癌的范围综述** ｜ Colorectal Disease : the Official Journal of the Association of Coloproctology of Great Britain and Ireland · 2026-12 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133756/)
+  - 该综述系统梳理了TaTME联合DCAA的有限证据，指出其吻合口漏率低但功能评估不足，提示未来需开展同术式对照研究并关注长期排便功能。
+- **免疫检查点抑制剂治疗结直肠腹膜转移的系统评价** ｜ Journal of Gastrointestinal Cancer · 2026-12 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130914/)
+  - 系统评价提示ICI在dMMR/MSI-H结直肠腹膜转移中具临床获益，联合CRS可能改善生存，但证据均为回顾性，亟需前瞻性围手术期免疫治疗研究。
+- **基于马尔可夫模型分析氟尿嘧啶治疗患者报告症状负担的药理学研究** ｜ The AAPS Journal · 2026-12 · A 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127118/)
+  - 该研究首次应用最小连续时间马尔可夫模型描述5-FU治疗期间患者报告症状的动态变化，为个体化支持治疗提供量化工具，但样本量小需外部验证。
+- **结直肠癌中HLA-E、β2微球蛋白和HLA-G表达的临床病理及免疫关联** ｜ Pathology International · 2026-12 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109372/)
+  - HLA-E/β2M共高表达标识免疫炎症型结直肠癌亚型且预后良好，提示非经典HLA分子可作为免疫微环境分型与预后评估的补充标志物。
+- **椎体衰减与骨骼肌密度联合评估对结直肠癌的预后价值** ｜ Nutrition (burbank, Los Angeles County, Calif.) · 2026-11 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131933/)
+  - 术前CT定义的椎体低衰减与肌脂肪变性独立相关于非转移性结直肠癌总生存，联合指标提供有限增量预后信息，需外部验证。
+- **鹰茶多糖多靶点抗结直肠癌作用及机制研究** ｜ International Journal of Biological Macromolecules · 2026-11 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110300/)
+  - 该研究揭示鹰茶多糖HTPA3S1通过调控MAPK/MMPs、CDK4/6-Rb、凋亡与自噬多靶点抑制结肠癌细胞，为天然产物辅助治疗结直肠癌提供实验依据。
+- **基于因果回路图探讨低收入医疗服务不足人群中结直肠癌筛查提供与推广策略的权衡** ｜ BMC Primary Care · 2026-09 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133237/)
+  - 该研究利用系统思维方法揭示了低收入人群结直肠癌筛查中直接提供与推广干预之间的资源权衡，为优化筛查策略和资源配置提供了新视角，对肠癌筛查实践有启示意义。
+- **术前系统性炎症对局部结肠癌复发的影响** ｜ International Journal of Colorectal Disease · 2026-09 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127073/)
+  - 术前炎症标志物（白细胞、中性粒细胞、淋巴细胞、白蛋白、PNI）可独立预测II/III期结肠癌术后远处复发，提示炎症评估有助于风险分层和辅助治疗决策。
+- **注意力增强CNN用于结肠镜结直肠病变AI分类** ｜ Plos One · 2026 · C 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138388/)
+  - 轻量注意力模块提升CNN对结肠镜图像的分类性能，为AI辅助结肠镜减少漏诊提供高效策略，但需视频级前瞻验证。
+- **骨骼肌指数与结直肠梗阻急诊手术临床结局的关联：回顾性队列研究** ｜ Revista Do Colegio Brasileiro de Cirurgioes · 2026 · B 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130323/)
+  - 低骨骼肌指数独立预测结直肠梗阻急诊手术后住院延长和并发症加重，提示肌少症评估可优化围手术期风险分层。
+- **宏量营养素质量指数与肾癌发病风险的前瞻性关联：PLCO筛查试验结果** ｜ Frontiers in Public Health · 2026 · A 级 · 37 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115537/)
+  - 该研究在PLCO队列中揭示膳食宏量营养素质量与肾癌发病呈负相关，虽非肠癌主题，但提示饮食质量评估方法可迁移至结直肠癌及肝转移的病因与预后研究。
+- **PAQR3泛癌表达特征、预后价值及免疫特性分析** ｜ Cancer Reports (hoboken, N.J.) · 2026-12 · B 级 · 36 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132026/)
+  - PAQR3在多种癌症中低表达且与预后及免疫浸润相关，为肠癌预后标志物及免疫治疗靶点研究提供线索，但需独立验证。
+- **面向患者级因果生存分析的删失感知深度学习** ｜ Artificial Intelligence in Medicine · 2026-11 · C 级 · 36 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125676/)
+  - 将删失过程建模为辅助表征学习任务，为肠癌临床试验提供个体化生存与治疗效应估计，提示肝转移研究应重视删失机制。
+- **瑞典微创右半结肠切除术体内吻合实施现状：全国调查** ｜ Techniques in Coloproctology · 2026-11 · C 级 · 36 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117584/)
+  - 瑞典全国调查显示体内吻合在微创右半结肠切除术中快速普及（2017年10%至2024年50%），主要由微创手术推广驱动，为未来评估其临床结局提供基线，提示肠癌外科技术演进趋势。
+- **原肌球蛋白表达失调作为癌症诊断标志物的系统评价** ｜ Biomarkers in Medicine · 2026-11 · B 级 · 36 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109172/)
+  - 该Meta分析提示TPM诊断性能中等且异质性大，不宜作为泛癌标志物；对肠癌肝转移诊断价值有限，需前瞻验证。
+- **甘氨酸氯胺诱导结直肠癌细胞复制期空间模式化DNA低甲基化** ｜ Environmental and Molecular Mutagenesis · 2027-01 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133734/)
+  - 揭示炎症氧化应激通过甲基供体缺乏导致复制期DNA低甲基化，为肠癌表观遗传紊乱与炎症关联提供机制线索。
+- **Hugo机器人辅助直肠癌手术：与达芬奇机器人及腹腔镜手术比较的初步多中心经验** ｜ Anticancer Research · 2026-12 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132530/)
+  - Hugo机器人系统在直肠癌手术中初步可行且并发症率低，但样本量小，尚不能证明其等效或优于达芬奇和腹腔镜，需前瞻性研究验证。
+- **ASCO 2026外科肿瘤学亮点：从手术刀到生物学驱动策略** ｜ Indian Journal of Surgical Oncology · 2026-11 · C 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143792/)
+  - ASCO 2026强调肿瘤生物学和围手术期系统治疗对手术决策的影响，尤其TORCH-C提示新辅助免疫治疗在高危MSS/pMMR结肠癌的潜力，启示肠癌肝转移需多学科整合。
+- **结直肠癌前病变的分子影像学：现状与新兴技术** ｜ Molecular Pharmaceutics · 2026-11 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43124827/)
+  - 系统梳理分子影像（PET/CT、荧光、超声、光声）在结直肠癌前病变检测中的应用与挑战，为提升早期发现和干预提供影像学新思路。
+- **IL16相关lncRNA在结肠癌中的特征：基于bulk与单细胞转录组的解析** ｜ Functional & Integrative Genomics · 2026-11 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111662/)
+  - 该研究揭示IL16相关lncRNA在结肠癌中具有细胞类型特异性分布，提示bulk转录组关联不能直接解读为细胞内共调控，为肠癌生物标志物研究提供细胞分辨视角。
+- **基于18F-FDG PET/CT影像组学无创预测结直肠癌微卫星不稳定状态** ｜ Molecular Imaging and Radionuclide Therapy · 2026-11 · C 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109322/)
+  - 利用PET/CT影像组学无创预测MSI状态，可弥补组织活检侵入性局限，为肠癌免疫治疗筛选提供新思路，但需外部验证。
+- **TCR-T细胞疗法治疗晚期实体瘤：2026 ASCO年会数据批判性综述** ｜ Cancer Immunology, Immunotherapy : CII · 2026-09 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126985/)
+  - 该综述汇总了2026 ASCO报道的TCR-T治疗实体瘤（含肠癌）最新数据，提示TCR-T在肠癌等实体瘤中可行且安全，但需谨慎解读早期单臂研究结果，为肠癌肝转移的细胞治疗研究提供了方向。
+- **错配修复状态与辅助化疗对高危II期结肠癌长期肿瘤学结局的影响：回顾性研究** ｜ BMC Surgery · 2026-09 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114353/)
+  - 本研究提示高危II期结肠癌中MMR状态与辅助化疗获益无显著交互作用，挑战了dMMR患者免化疗的常规认知，需更大样本验证以指导个体化决策。
+- **护士主导的心理支持对结直肠癌手术患者焦虑的干预效果：整合性文献综述** ｜ Canadian Oncology Nursing Journal = Revue Canadienne de Nursing Oncologique · 2026 · B 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129471/)
+  - 护士主导的心理支持可降低结直肠癌围手术期焦虑，早期启动、出院后延续及多学科家庭参与是关键，提示应将心理干预纳入围手术期管理路径。
+- **混合型结肠腺癌转移关系的多区域系统发育分析：一例病例报告** ｜ Frontiers in Oncology · 2026 · C 级 · 35 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128373/)
+  - 通过多区域取样和系统发育分析，揭示混合型结肠腺癌转移灶更源于传统腺癌成分而非黏液成分，提示表型引导的空间取样对精准生物标志物选择和治疗的重要性。
+- **山奈酚抑制HIF-1α/MDR-1药物外排并调控结肠癌细胞自噬与凋亡** ｜ Journal of Cellular Physiology · 2026-12 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137971/)
+  - 揭示山奈酚通过HIF-1α/MDR-1轴逆转结肠癌缺氧相关多药耐药的机制，为克服化疗耐药提供天然化合物候选，但尚需体内及临床验证。
+- **线粒体分裂抑制剂Mdivi-1增强化疗药物对结直肠癌细胞的抗癌及抗迁移活性** ｜ Anticancer Research · 2026-12 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132540/)
+  - 该研究揭示Mdivi-1通过抑制Drp1增强多柔比星和吉西他滨对结直肠癌细胞的杀伤和抗迁移作用，提示靶向线粒体动力学可能成为化疗增敏新策略。
+- **IL-22在胃肠道肿瘤中的全球文献计量学分析** ｜ Human Vaccines & Immunotherapeutics · 2026-12 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125542/)
+  - 该文献计量分析揭示IL-22在胃肠道肿瘤（尤其结直肠癌）中的研究热点与趋势，提示IL-22-STAT3轴及免疫治疗潜力，为肠癌肝转移微环境研究提供新视角。
+- **数字化CD3/CD8免疫评分在结肠腺癌中的预后价值：回顾性队列研究** ｜ International Journal of Surgical Pathology · 2026-12 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116418/)
+  - 基于CD3/CD8的数字化免疫评分可区分结肠腺癌预后，提示免疫微环境量化有望成为肠癌（含肝转移）风险分层与免疫治疗决策的辅助工具。
+- **三联吡啶Pd(II)和Pt(II)配合物对结直肠癌细胞的优越活性及对微管动力学的差异化影响** ｜ RSC Advances · 2026-11 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116219/)
+  - 该研究揭示金属中心决定抗肠癌活性与微管作用模式，为开发选择性金属药物先导化合物提供依据，但尚处体外阶段，对肝转移研究启示有限。
+- **DMF-DMA衍生三嗪及稠合三嗪骨架作为EGFR靶向抗癌剂的合成、生物评价与分子模拟** ｜ Bioorganic & Medicinal Chemistry Letters · 2026-11 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110044/)
+  - 该研究开发了新型EGFR抑制剂三嗪类化合物，对HCT116肠癌细胞有抑制活性，为肠癌靶向治疗提供了新化学骨架，但尚处临床前早期。
+- **HALP评分、预后营养指数与淋巴结比率在右半结肠腺癌中的预后价值：单中心回顾性队列分析** ｜ BMC Surgery · 2026-09 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114248/)
+  - 本研究证实术前连续PNI是右半结肠腺癌独立预后因素，而HALP和LNR在高淋巴结检出数下预后价值减弱，提示营养免疫指标可辅助TNM分期。
+- **化疗给药血管通路选择：输液港、PICC、中线导管与外周静脉留置针的比较叙述性综述** ｜ Frontiers in Surgery · 2026 · B 级 · 34 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121640/)
+  - 系统比较了四种化疗血管通路的安全性、成本与适用场景，强调应依据药物刺激性、疗程、患者血管条件及医疗资源个体化选择，并指出外科医生主导超声引导输液港置入在介入放射资源有限地区可行。
+- **VEGF、Endoglin和CD31作为结直肠癌血管生成生物标志物的免疫组化评估** ｜ Iranian Journal of Pathology · 2027-01 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116038/)
+  - 本研究提示VEGF表达与结直肠癌肿瘤出芽和分级显著相关，支持抗VEGF靶向治疗在早期CRC中的潜在应用价值。
+- **家族性胰腺癌家系中胰腺外恶性肿瘤的谱系特异性聚集模式** ｜ Pancreatology : Official Journal of the International Association of Pancreatology (IAP) ... [et Al.] · 2026-12 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132628/)
+  - 家族性胰腺癌家系中结直肠癌等胰腺外肿瘤呈谱系特异性聚集且早发比例升高，提示肠癌遗传筛查应关注胰腺癌家族史背景。
+- **广西恶性肿瘤患者华支睾吸虫感染率及分布横断面研究** ｜ Plos Neglected Tropical Diseases · 2026-12 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123911/)
+  - 该研究揭示广西癌症患者中华支睾吸虫感染率存在癌种、年龄和性别差异，提示在流行区对中老年男性及上呼吸消化道癌患者开展针对性筛查的必要性，为肠癌肝转移的病因学研究和个体化筛查提供参考。
+- **局部晚期直肠癌真实世界治疗结局：全程新辅助治疗与放化疗的对比评估** ｜ Indian Journal of Surgical Oncology · 2026-11 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143847/)
+  - 真实世界数据显示TNT提高R0切除率但未改善生存，提示需前瞻性研究验证并关注分期偏倚与选择偏倚。
+- **美国牙科就诊与结直肠癌筛查依从性的关联研究** ｜ Cancer Causes & Control : CCC · 2026-11 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111654/)
+  - 牙科就诊缺失与肠癌筛查不依从显著相关，提示牙科诊疗场景可作为机会性筛查推广触点，为提升筛查覆盖率提供新路径。
+- **生成式人工智能在结直肠外科临床教学中的应用：一项探索性整群随机对照研究** ｜ International Journal of Colorectal Disease · 2026-09 · A 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43127081/)
+  - ChatGPT辅助教学可提升实习生短期成绩，但整群设计精度有限；提示AI或可优化肠癌外科培训，需更严谨验证。
+- **术前内镜下染色在左半结肠癌腹腔镜手术中的优势：倾向性评分匹配回顾性研究** ｜ BMC Gastroenterology · 2026-09 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43107902/)
+  - 术前内镜染色可缩短左半结肠癌腹腔镜术后住院时间、促进恢复，为肠癌微创手术术前定位提供低成本优化策略，但对肝转移等远期结局尚无证据。
+- **卡培他滨单药对比CapeOX方案在高龄结肠癌辅助化疗中的疗效与安全性：倾向性匹配研究** ｜ Frontiers in Oncology · 2026 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140648/)
+  - 高龄结肠癌患者中卡培他滨单药与CapeOX疗效相当但毒性更低，且完成≥6周期化疗与更低复发风险相关，提示减毒方案和化疗完成度的重要性。
+- **结直肠癌中CDKN1B/p27Kip1核与胞质表达的临床病理意义及其与肿瘤进展和患者结局的相关性** ｜ Contemporary Oncology (poznan, Poland) · 2026 · B 级 · 33 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135481/)
+  - 本研究未发现p27Kip1表达与结直肠癌进展或生存显著相关，提示其作为预后标志物的价值有限，需重新审视细胞周期调控因子在肠癌中的复杂作用。
+- **社区医院转移性结直肠癌分子检测流程与实施现状** ｜ medRxiv (预印本) · 2026-12-06 ·  级 · 32 分 · [原文](https://doi.org/10.64898/2026.12.04.26369618)
+  - 揭示社区医院mCRC分子检测流程延迟与报告差异问题，提示优化检测路径对及时指导靶向治疗和肝转移决策具有现实意义。
+- **伊立替康联合毒胡萝卜素在炎症相关结直肠癌小鼠模型中的心脏损伤评估** ｜ Biochemical and Biophysical Research Communications · 2026-12 · B 级 · 32 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43143044/)
+  - 该研究在临床前模型中证实伊立替康联合毒胡萝卜素不加重结直肠癌相关心脏损伤，反而减轻心脏重构与炎症，为联合方案的心脏安全性提供了初步证据，对肠癌肝转移患者化疗心脏毒性管理有参考价值。
+- **胰腺癌腹膜癌HIPEC治疗体内模型的建立与优化** ｜ European Surgical Research. Europaische Chirurgische Forschung. Recherches Chirurgicales Europeennes · 2026-12 · B 级 · 32 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138117/)
+  - 该研究首次建立胰腺癌腹膜癌HIPEC小鼠模型，为肠癌腹膜转移的HIPEC研究提供可借鉴的临床前平台。
+- **大语言模型在结直肠手术并发症场景中的领域特异性表现：与经验外科医生的比较调查** ｜ American Journal of Surgery · 2026-11 · C 级 · 32 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113438/)
+  - LLM在结直肠手术并发症的结构化决策任务中表现优于外科医生，提示AI辅助决策在肠癌围手术期管理中的潜在价值，但需进一步验证其临床安全性。
+- **绝经前激素受体阳性乳腺癌患者长期患者报告结局研究** ｜ ESMO Open · 2026-11 · A 级 · 32 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112732/)
+  - 该研究揭示乳腺癌长期治疗副作用持续影响生活质量与性健康，虽非肠癌研究，但其PRO评估方法学与长期随访设计对肠癌幸存者生活质量研究具借鉴意义。
+- **马来西亚机器人普通外科全国审计：2025年结直肠手术占27.2%** ｜ The Medical Journal of Malaysia · 2026-11 · B 级 · 32 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109420/)
+  - 该审计首次建立马来西亚机器人普外科国家基线，显示结直肠手术占比最高，为肠癌微创手术的区域性推广与结局评估提供参照。
+- **维生素B12水平在癌症患者放化疗后的临床、预后及生存意义** ｜ Cureus · 2026-10 · B 级 · 32 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108935/)
+  - 系统综述提示化疗对维生素B12影响不一致，但功能性B12恶化与化疗周围神经毒性及生存相关，值得在肠癌及肝转移人群中验证其预后与毒性预测价值。
+- **英国医护人员健康服务与癌症筛查利用的种族及移民差异** ｜ medRxiv (预印本) · 2026-12-01 ·  级 · 31 分 · [原文](https://doi.org/10.64898/2026.11.30.26369261)
+  - 医护人员中少数族裔及海外出生者肠癌筛查利用率显著偏低，提示肠癌筛查公平性干预需关注职业人群中的结构性障碍。
+- **经肛括约肌间切除联合整块前列腺切除治疗侵犯前列腺的局部晚期低位直肠癌：病例系列** ｜ Surgical Endoscopy · 2026-12 · C 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139959/)
+  - 该研究提示对侵犯前列腺的局部晚期低位直肠癌，经肛ISR联合整块前列腺切除可避免全盆腔脏器切除并保留肛门排尿功能，为器官保留提供新选择。
+- **血清FTIR光谱用于结直肠癌识别** ｜ Lasers in Medical Science · 2026-12 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43139956/)
+  - 血清FTIR光谱结合多变量分析可区分结直肠癌与健康人，为无创早期诊断提供新思路，但样本量小、缺乏外部验证，尚需在肝转移等分期场景中进一步验证。
+- **柠檬醛自纳米乳递送系统在CT26结直肠癌模型中的体内外评价** ｜ Naunyn-schmiedeberg's Archives of Pharmacology · 2026-12 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137630/)
+  - 该研究通过SNEDDS改善柠檬醛水溶性，在CT26模型中初步验证其抗结直肠癌活性，为天然产物递送系统用于肠癌治疗提供临床前依据。
+- **结直肠癌术后围手术期氧化应激动态变化的前瞻性观察研究** ｜ Anticancer Research · 2026-12 · A 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132533/)
+  - 本研究揭示结直肠癌术后氧化应激标志物呈时间性变化，但与并发症关联有限，提示需联合炎症、代谢及免疫标志物以优化围手术期风险分层。
+- **支持全科医生结肠镜转诊的决策工具（Refer4Scope）与教育模块** ｜ Australian Journal of Primary Health · 2026-12 · C 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126112/)
+  - 该工具通过辅助全科医生规范转诊结肠镜，有望优化医疗资源分配、提高转诊质量，对肠癌筛查和早期诊断具有实践意义。
+- **新型计算机辅助诊断系统在临床实践中鉴别无蒂锯齿状病变为肿瘤性病变的诊断性能** ｜ Digestion · 2026-12 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117126/)
+  - NBI-CAD系统在结肠镜检查中鉴别SSL为肿瘤性病变具有高敏感性，内镜医师结合CAD可提高特异性和准确性，但直肠乙状结肠位置和JNET 1型是误诊独立风险因素，提示需优化CAD算法并关注特定病变类型。
+- **胆碱酯酶与乳酸脱氢酶比值在老年结直肠癌患者中的预后价值** ｜ Japanese Journal of Clinical Oncology · 2026-11 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109657/)
+  - ChE-LDH比值可作为老年结直肠癌根治术后补充预后标志物，提示衰老相关代谢炎症状态影响肠癌预后，但肝转移特异性价值有限。
+- **苯并噻唑衍生物对结直肠癌细胞系的生物学效应** ｜ Plos One · 2026 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118153/)
+  - 新型苯并噻唑衍生物通过调控Bcl-2家族和p53诱导结直肠癌细胞凋亡并抑制迁移，为肠癌治疗提供候选化合物，但肝转移相关性和体内验证尚缺。
+- **miR-383-5p与miR-125a-3p结合位点变异在结直肠癌中的组织病理学特征分析** ｜ Wiadomosci Lekarskie (warsaw, Poland : 1960) · 2026 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116587/)
+  - 本研究揭示miRNA结合位点SNP与结直肠癌的微弱关联，提示非编码区变异可能参与肿瘤发生但效应有限，为肠癌分子机制研究提供线索。
+- **基于张量相似性网络刻画结直肠癌空间模式** ｜ Biology Methods & Protocols · 2026 · B 级 · 31 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116152/)
+  - 提出张量相似性网络框架分析空间转录组数据，揭示空间组织约束网络结构，为空间生物标志物发现和肿瘤架构表征提供新方法。
+- **伊朗克尔曼地区结直肠腺癌错配修复蛋白免疫组化评估及临床病理相关性** ｜ Iranian Journal of Pathology · 2027-01 · B 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116050/)
+  - 该研究证实IHC检测MMR蛋白在资源有限地区可行，dMMR检出率41.2%提示筛查价值，但需分子验证；对肠癌免疫治疗标志物筛选有参考意义。
+- **新型噻唑并嘧啶类PI3K/AKT/mTOR抑制剂的合成及抗结直肠癌活性研究** ｜ Molecular Diversity · 2026-12 · B 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43144480/)
+  - 发现新型噻唑并嘧啶化合物对HCT116具显著抗增殖活性并诱导凋亡，为肠癌靶向PI3K/AKT/mTOR通路提供先导化合物，但尚处体外阶段。
+- **CT结肠成像在智利FIT阳性人群筛查中作为结肠镜分诊检查的回顾性队列研究** ｜ Journal of Gastrointestinal Cancer · 2026-12 · B 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137875/)
+  - 在资源有限地区，CTC可有效分诊FIT阳性患者，优先安排高危者结肠镜，优化内镜资源配置，对肠癌筛查策略有借鉴意义。
+- **Peutz-Jeghers综合征癌症高发与息肉负荷无关** ｜ Cancer Epidemiology, Biomarkers & Prevention : a Publication of the American Association for Cancer Research, Cosponsored By the American Society of Preventive Oncology · 2026-12 · B 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117340/)
+  - PJS患者癌症风险显著增高且与息肉负荷无关，提示肠癌监测应超越息肉负荷，关注遗传背景和肠外肿瘤筛查。
+- **内脏神经阻滞与毁损术治疗癌性内脏痛的透视指标与临床结局** ｜ Pain Physician · 2026-11 · B 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43123778/)
+  - 该研究证实内脏神经阻滞/毁损术对癌性内脏痛安全有效，且结直肠癌患者透视时间与辐射剂量更高，提示需优化操作策略。
+- **无线动力胶囊在消化不良、恶心和便秘管理中的适当应用：RAND/UCLA专家共识** ｜ Neurogastroenterology and Motility · 2026-11 · C 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43107884/)
+  - 该共识为无线动力胶囊在功能性胃肠病中的规范使用提供场景标准，与肠癌及肝转移诊疗无直接关联，对肠癌研究启示有限。
+- **经肛直肠离断与单吻合器吻合（TTSS）的原则与技术要点** ｜ Surgery · 2026-10 · C 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126756/)
+  - 系统阐述TTSS技术原则，强调经肛直视下精准离断与单吻合器吻合可优化低位直肠癌远端切缘与吻合质量，为保肛手术提供技术规范。
+- **基于GLOBOCAN 2020的也门癌症发病与死亡建模：实证与秩次分析** ｜ The Gulf Journal of Oncology · 2026-09 · B 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114836/)
+  - 该研究通过数学模型揭示也门癌症高致死率（M/I比67.7%），结直肠癌为第二常见癌种，提示资源匮乏地区晚期诊断问题突出，对肠癌筛查策略有参考价值。
+- **TRIOCOL研究：溃疡性结肠炎晚期药物治疗失败后继续药物治疗与结肠切除术的生活质量、功能与满意度比较研究方案** ｜ Plos One · 2026 · A 级 · 30 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131208/)
+  - 该研究方案聚焦溃疡性结肠炎晚期药物治疗失败后手术与继续药物治疗的偏好设计比较，虽非结直肠癌直接研究，但其方法学与患者报告结局评估思路对肠癌肝转移患者治疗决策与生活质量研究有借鉴意义。
+- **E-cadherin、Vimentin与Oct-4评估结直肠癌EMT及其与组织学分级和区域淋巴结转移的相关性** ｜ Iranian Journal of Pathology · 2027-01 · B 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116369/)
+  - 小样本免疫组化研究证实EMT标志物改变与结直肠癌淋巴结转移及高级别相关，提示其预后价值，但样本量小、缺乏肝转移数据，对肝转移研究启示有限。
+- **术前相位角与结直肠癌根治术后生存：回顾性队列研究** ｜ European Journal of Surgical Oncology : the Journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2026-12 · B 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138678/)
+  - 术前生物电阻抗相位角可能提示结直肠癌根治术后宿主相关预后，但连续变量分析无统计学意义，阈值需外部验证，暂不足以改变临床实践。
+- **经肛局部切除在直肠癌等待观察策略中用于近完全缓解及局部再生的探索性研究** ｜ The American Surgeon · 2026-12 · C 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137931/)
+  - 该研究提示经肛局部切除可作为近完全缓解或小范围局部再生患者的保肛选择，为等待观察策略的失败管理提供了新思路，但需多中心验证。
+- **脑转移瘤放疗后出血相关因素分析：基于人群的队列研究** ｜ Cureus · 2026-10 · B 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116195/)
+  - 脑转移放疗后出血风险与肿瘤类型（黑色素瘤高于肠癌）及卒中史相关，提示肠癌脑转移患者放疗后出血风险较低，但仍需个体化监测。
+- **抖音与B站结直肠癌短视频质量与可靠性横断面评估** ｜ BMC Gastroenterology · 2026-09 · B 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43114165/)
+  - 短视频平台肠癌信息质量参差不齐，互动指标与质量脱钩，提示需加强专业参与和平台监管，对患者教育及肝转移科普有警示意义。
+- **埃塞俄比亚癌症患者药物相关问题负担的系统评价与Meta分析** ｜ Therapeutic Advances in Drug Safety · 2026 · B 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140916/)
+  - 该研究揭示资源有限地区癌症患者药物相关问题高发，提示在肠癌及肝转移治疗中需加强药学监护与药物安全管理。
+- **口腔、胃与结直肠癌共享转录组及蛋白互作网络特征鉴定** ｜ Cancer Informatics · 2026 · B 级 · 29 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140904/)
+  - 该研究通过跨癌种转录组与PPI网络分析，揭示口腔、胃、结直肠癌共享增殖、ECM和基因组维护相关分子特征，为肠癌肝转移共性机制及候选靶点筛选提供计算框架，但需实验验证。
+- **南印度人群结直肠肿瘤中COX-2表达趋势研究** ｜ Annals of African Medicine · 2026-12 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142604/)
+  - COX-2在结直肠癌及腺瘤中高表达，在非肿瘤切缘低表达，支持其参与早期癌变，提示COX-2或为化学预防与预后标志物。
+- **2001-2020年巴西老年人群头颈癌比例持续上升的医院登记分析** ｜ Brazilian Journal of Otorhinolaryngology · 2026-12 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43138948/)
+  - 该研究提示老龄化使头颈癌负担向老年人群集中，虽非肠癌主题，但提示肠癌及肝转移研究亦应关注老年人群治疗决策与政策适配。
+- **EUREKAα人工智能视觉支持系统在微创结直肠癌手术中的安全性：前瞻性I期研究** ｜ Anticancer Research · 2026-12 · A 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132555/)
+  - 该研究首次前瞻性证实AI视觉支持系统EUREKAα在微创结直肠癌手术中安全可行，为AI辅助手术的临床转化提供了初步证据，但需更大样本验证其临床获益。
+- **钌(II)-芳烃配合物抗结直肠癌及耐药细胞活性研究** ｜ Bioorganic Chemistry · 2026-11 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118889/)
+  - 新型钌配合物1a对结直肠癌及多药耐药细胞显示细胞毒活性，为铂类耐药肠癌提供潜在替代化疗骨架，但尚需体内与机制验证。
+- **沙特利雅得第二健康集群筛查人群结直肠癌风险因素及预测因素分析** ｜ Journal of Family Medicine and Primary Care · 2026-08 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142103/)
+  - 该研究揭示年龄是沙特筛查人群结肠镜异常发现的主要独立预测因素，提示基于年龄的风险分层策略可优化社区CRC筛查，对肝转移高危人群早期识别有参考价值。
+- **沙特塔伊夫45-75岁基层就诊人群结直肠癌筛查普及率及障碍分析** ｜ Journal of Family Medicine and Primary Care · 2026-08 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43142090/)
+  - 该研究揭示筛查率极低（2.7%）的主因是医生未推荐这一系统性障碍而非认知不足，提示肠癌筛查促进应聚焦电子病历自动提醒与基层医生培训。
+- **SARS-CoV-2来源肽通过锌指基序诱导人细胞IL-6并受植物表达抗炎细胞因子抑制** ｜ Plos One · 2026 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131241/)
+  - 揭示Nsp10锌指基序诱导IL-6的机制，IL-37b/IL-38可减轻细胞因子释放，为肠癌炎症微环境干预提供潜在靶点。
+- **木犀草酸酰胺衍生物的合成及抗结直肠癌增殖活性评价** ｜ Frontiers in Chemistry · 2026 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129709/)
+  - 通过结构修饰天然产物木犀草酸获得新型酰胺衍生物并初步评价抗CRC活性，为肠癌新药研发提供先导化合物，但与肝转移无直接关联。
+- **胰腺导管腺癌微环境中的细胞因子网络** ｜ Frontiers in Medicine · 2026 · B 级 · 28 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129364/)
+  - 该综述系统梳理PDAC微环境细胞因子网络，虽非肠癌研究，但其免疫-基质互作与免疫抑制微环境机制对结直肠癌肝转移微环境研究有借鉴意义。
+- **Teucrium polium亚种提取物的化学成分及多靶点生物活性：体外与计算机模拟整合证据** ｜ Chemistry & Biodiversity · 2026-12 · B 级 · 27 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43137579/)
+  - 该研究揭示植物提取物通过多靶点抑制HCT116增殖，为肠癌天然产物药物开发提供候选分子，但与肝转移直接关联有限。
+- **单孔机器人前切除术学习曲线：不同外科背景两位术者的描述性比较** ｜ Journal of Robotic Surgery · 2026-12 · C 级 · 27 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43117609/)
+  - 单孔机器人直肠前切除学习曲线因术者背景而异，提示结构化培训与病例选择对推广该技术、保障肠癌手术质量至关重要。
+- **住院成人营养风险的时间趋势、亚组模式及相关因素：大型回顾性队列研究** ｜ The British Journal of Nutrition · 2026-11 · B 级 · 27 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43109231/)
+  - 大型住院队列显示营养风险患病率8年间从12.8%升至21.5%，提示肠癌住院患者营养筛查与干预需常态化，尤其影响肝转移围手术期管理。
+- **LRRC19作为结直肠癌预后生物标志物及其与免疫浸润的相关性** ｜ Computer Methods in Biomechanics and Biomedical Engineering · 2026-12 · B 级 · 26 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130597/)
+  - 基于公共数据库发现LRRC19低表达与结直肠癌不良预后及免疫浸润相关，为预后标志物研究提供线索，但缺乏肝转移专门分析及实验验证。
+- **Hugo机器人系统采用腹腔镜方形布孔用于结直肠手术的初步经验** ｜ Asian Journal of Endoscopic Surgery · 2026 · C 级 · 26 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132397/)
+  - 将传统腹腔镜方形布孔迁移至Hugo机器人系统可行且安全， docking时间短、无中转开腹，为机器人手术初学者提供低门槛过渡方案，但需更大样本验证肿瘤学结局。
+- **马里兰州非洲裔移民与难民结直肠癌筛查障碍与促进因素的定性研究** ｜ PLOS Global Public Health · 2026 · C 级 · 26 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118078/)
+  - 揭示非洲裔移民结直肠癌筛查的多层次障碍与促进因素，提示需文化适应性干预以提升筛查公平性，对肠癌防控具启示。
+- **柔性铑纳米电化学传感器用于硫化氢检测** ｜ Analytica Chimica Acta · 2027-01 · C 级 · 25 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43113252/)
+  - 开发柔性电化学传感器实现H2S可靠检测，为肠癌相关气体信号分子监测提供新工具，但尚需临床验证其肠癌/肝转移应用价值。
+- **奥莫替尼降低结直肠癌细胞活力并延迟伤口闭合** ｜ Anticancer Research · 2026-12 · B 级 · 25 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43132554/)
+  - 奥莫替尼在结直肠癌细胞中显示抗增殖和抗迁移潜力，但机制未明且缺乏选择性验证，提示需进一步评估其治疗窗及肝转移应用价值。
+- **跨性别女性肛门细胞学筛查接受率的回顾性分析** ｜ Sexual Health · 2026-12 · B 级 · 25 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43125582/)
+  - 跨性别女性（尤其HIV感染者）肛门癌筛查接受率极低，提示需制定包容性筛查指南并加强实施，对肠癌筛查公平性有借鉴意义。
+- **肿瘤部位对结直肠癌患者生活质量的影响** ｜ Clinical Oncology (royal College of Radiologists (great Britain)) · 2026-11 · B 级 · 25 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43131862/)
+  - 直肠癌较结肠癌显著降低生活质量，提示肠癌研究需按部位分层评估预后与干预，肝转移患者尤应关注直肠原发灶对生活质量的影响。
+- **复发直肠癌切除后V-Y皮瓣单期会阴阴道外阴成形术** ｜ Wiadomosci Lekarskie (warsaw, Poland : 1960) · 2026 · C 级 · 25 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116620/)
+  - 展示双侧V-Y推进皮瓣在复发直肠癌侵犯阴道下段R0切除后会阴重建中的可行性，为局部复发需联合脏器切除的肠癌患者提供整形修复参考。
+- **阿片类药物处方与慢性非癌痛患者医疗质量指标达标的相关性** ｜ Journal of Public Health (berlin, Germany) · 2026 · B 级 · 25 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43108924/)
+  - 接受阿片类药物处方与更高预防保健质量指标达标率相关，提示肠癌筛查等预防服务可能因阿片减量而受影响，需在肝转移患者全程管理中关注镇痛与筛查的平衡。
+- **非诺贝特抑制SW620结直肠癌细胞增殖并改变细胞周期进程** ｜ Oncology Letters · 2027-01 · B 级 · 24 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135036/)
+  - 非诺贝特通过细胞静止效应而非凋亡诱导抑制肠癌细胞增殖，提示PPARα激动剂或可老药新用，但需进一步机制与体内验证。
+- **败毒梭菌菌血症与结直肠恶性肿瘤的强关联：回顾性病例系列** ｜ Diagnostic Microbiology and Infectious Disease · 2026-11 · C 级 · 24 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43118634/)
+  - 败毒梭菌菌血症高度提示结直肠癌，应触发胃肠道检查以早期诊断，对肠癌筛查和肝转移防治有警示意义。
+- **新型四氢异喹啉磺酰硫脲类化合物的抗结直肠癌活性研究** ｜ RSC Advances · 2026-11 · B 级 · 24 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115987/)
+  - 该研究合成18个新型四氢异喹啉磺酰硫脲化合物并初步评价抗结直肠癌活性，为肠癌药物开发提供新先导结构，但尚处早期体外阶段，对肝转移研究启示有限。
+- **肠道子宫内膜异位症手术的术后结局：巴西转诊中心十年经验** ｜ International Journal of Colorectal Disease · 2026-09 · B 级 · 24 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43120212/)
+  - 该研究虽非肠癌领域，但其肠道切除与吻合口漏风险数据可为肠癌手术并发症评估提供参考，但与肝转移研究关联有限。
+- **CosMx癌组织中混合点TME组成的双锁定算子报告** ｜ Frontiers in Genetics · 2026 · C 级 · 24 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43122291/)
+  - 提出无需训练的空间转录组混合点恶性分数报告框架，为肠癌肝转移微环境精准解析提供方法学工具。
+- **加速康复外科在深部子宫内膜异位症肠道手术中的效果：回顾性队列研究** ｜ Journal of Reproduction & Infertility · 2026 · B 级 · 24 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43116282/)
+  - 该研究提示ERAS可加速深部子宫内膜异位症肠道手术恢复，但非肠癌人群，对肠癌/肝转移围手术期ERAS实践仅有间接参考价值。
+- **结直肠癌造口患者身体意象困扰与心理求助态度的横断面研究** ｜ Asia-pacific Journal of Oncology Nursing · 2026-12 · B 级 · 23 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141195/)
+  - 揭示造口患者身体意象困扰通过自我效能和社会支持降低心理求助意愿，提示肠癌全程管理需关注心理社会评估，但与肝转移直接关联有限。
+- **抗癌治疗下仍发冠状动脉栓塞的癌症相关非细菌性血栓性心内膜炎一例** ｜ JACC. Case Reports · 2026-12 · C 级 · 23 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130111/)
+  - 揭示癌症相关NBTE抗凝下仍可栓塞，提示肠癌患者需警惕冠脉栓塞，栓塞物病理有助诊断。
+- **结直肠癌不同部位临床病理特征及管理差异：喀土穆多中心横断面研究** ｜ BMC Gastroenterology · 2026-09 · B 级 · 23 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133199/)
+  - 该研究证实结直肠癌不同部位在临床表现、病理特征及治疗选择上存在显著差异，提示肠癌诊疗需按部位个体化，但样本量小且随访短，对肝转移研究启示有限。
+- **精油、纯露与油树脂的化学成分比较及抗增殖活性研究** ｜ Natural Product Research · 2026-12 · B 级 · 22 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43144594/)
+  - 该文比较同一植物三种提取物的化学组成与抗肿瘤增殖活性，为肠癌天然产物筛选提供候选，但尚属体外初步证据，距肝转移临床转化较远。
+- **中国宫颈癌队列全外显子组测序揭示异质性突变特征与预测新抗原** ｜ Frontiers in Oncology · 2026 · B 级 · 22 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141238/)
+  - 该研究虽聚焦宫颈癌，但其突变特征异质性、TMB变异及新抗原预测框架可借鉴于肠癌免疫治疗分层，尤其MMR缺陷与HRD样特征对肝转移免疫策略有启示。
+- **中国结直肠癌患者家庭韧性及其相关因素：横断面研究** ｜ Frontiers in Psychology · 2026 · B 级 · 22 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128742/)
+  - 该研究揭示结直肠癌患者家庭韧性受多因素影响，提示临床应关注患者家庭支持与应对能力，但非肝转移特异性，对肠癌肝转移研究启示有限。
+- **原发性胃肠道黏膜黑色素瘤的多模态影像与临床病理特征：回顾性病例系列** ｜ Frontiers in Oncology · 2026 · C 级 · 22 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128495/)
+  - 该研究系统描述了罕见胃肠道黏膜黑色素瘤的影像与病理特征，提示手术联合免疫治疗可能改善生存，为肠癌鉴别诊断及罕见亚型治疗提供参考。
+- **结直肠外科住院医师培训准备度、培训经历与职业驱动因素：全国性调查** ｜ The Journal of Surgical Research · 2026-11 · C 级 · 21 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110519/)
+  - 揭示结直肠外科住院医师在腹腔镜、机器人和内镜等技术准备度的不足，提示需加强结构化培训和导师制，对肠癌外科人才培养有启示。
+- **伊维菌素联合CYP3A4抑制剂治疗肠癌致严重脑病一例** ｜ Cureus · 2026-10 · C 级 · 21 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115114/)
+  - 报道一例肠癌患者自行服用伊维菌素及多种CYP3A4抑制剂导致严重脑病，警示网络替代疗法风险，提示临床需详细记录非处方用药。
+- **护士导航员对结直肠癌患者的价值：一项定性研究** ｜ Canadian Oncology Nursing Journal = Revue Canadienne de Nursing Oncologique · 2026 · C 级 · 21 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129786/)
+  - 患者视护士导航员为联系点、支持系统和联络人，可指导未来导航项目建立，但需在肝转移等复杂路径中验证其临床与结局影响。
+- **癌症患者人工瓣膜心内膜炎致瓣周漏及获得性室间隔缺损一例** ｜ JACC. Case Reports · 2026-12 · C 级 · 20 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43130110/)
+  - 报道直肠癌患者人工瓣膜心内膜炎并发瓣周漏和室间隔缺损，提示肠癌患者合并人工瓣膜时需警惕感染性心内膜炎并及时TEE干预。
+- **卡培他滨辅助治疗中重度高甘油三酯血症合并因子V Leiden血栓倾向：一例病例报告** ｜ Cardio-oncology (london, England) · 2026-09 · C 级 · 20 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133597/)
+  - 报道卡培他滨罕见代谢不良反应——重度高甘油三酯血症，提示对合并血栓倾向的肠癌患者需加强代谢监测与多学科管理。
+- **无症状May-Thurner综合征的血管内治疗：为安全结直肠切除术创造条件** ｜ The American Surgeon · 2026-11 · C 级 · 19 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111307/)
+  - 本文报道一例低直肠癌合并May-Thurner综合征患者，通过术前血管内介入（弹簧圈栓塞+髂静脉支架）安全完成APR，提示肠癌合并血管异常时多学科协作的重要性。
+- **从皮脂腺肿瘤识别内脏恶性肿瘤预警：Muir-Torre综合征病例分析** ｜ Journal of Family Medicine and Primary Care · 2026-08 · C 级 · 19 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43141667/)
+  - 通过皮脂腺肿瘤和家族史早期识别Muir-Torre综合征，提示肠癌遗传筛查应关注皮肤预警信号，实现从晚期诊断向主动预防的转变。
+- **黏膜下层缺失：结肠穿孔的隐藏风险** ｜ ACG Case Reports Journal · 2026-12 · C 级 · 18 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43121495/)
+  - 首次报道黏膜下层完全缺失致结肠活检后穿孔，提示肠癌监测中需警惕此解剖异常，避免低风险操作引发穿孔。
+- **奥曲肽治疗下消化道出血疗效的单中心观察研究** ｜ Medicine · 2026-11 · C 级 · 18 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43112088/)
+  - 奥曲肽对下消化道出血止血成功率高，但非肠癌/肝转移核心议题，仅对肿瘤相关出血的姑息处理有间接参考价值。
+- **细胞减灭术联合HIPEC治疗以卵巢肿瘤为首发表现的转移性肝内胆管癌：一例病例报告** ｜ Journal of Surgical Case Reports · 2026-12 · C 级 · 17 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140537/)
+  - 报道了以卵巢转移为首发表现的肝内胆管癌误诊为肠癌的罕见病例，提示CRS+HIPEC在高度选择的不明原发或非典型原发腹膜转移患者中可能获益，但需警惕诊断陷阱。
+- **儿童Cowden综合征以胃肠道息肉病为首发表现：两例病例报告** ｜ Translational Pediatrics · 2026-11 · C 级 · 16 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43135906/)
+  - 提示儿童多发结直肠息肉需警惕Cowden综合征，应尽早行PTEN基因检测，对早发性肠癌及遗传易感人群筛查有启示。
+- **伴肠母细胞分化的双分泌型结肠腺癌一例报告** ｜ Frontiers in Oncology · 2026 · C 级 · 16 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128398/)
+  - 报道罕见伴肠母细胞分化的结肠腺癌亚型并提出其癌变假说，提示肠癌组织学异质性需纳入肝转移鉴别诊断与分子分型。
+- **聚乙烯管保护鞘辅助内镜球囊扩张治疗直肠吻合口良性狭窄一例** ｜ Frontiers in Medicine · 2026 · C 级 · 15 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43128741/)
+  - 报道一种创新性PE管保护鞘技术，解决吻合口暴露钉导致球囊破裂的难题，为直肠吻合口狭窄内镜扩张提供实用补救方案，但需更多验证。
+- **Cronkhite-Canada综合征中结直肠黏膜内癌的内镜检出与整块切除：病例报告及文献综述** ｜ Clinical Case Reports · 2026-12 · C 级 · 14 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115496/)
+  - 在弥漫性炎性息肉病背景下识别局灶癌变并实现内镜整块切除，为Cronkhite-Canada综合征相关结直肠癌的早期诊断与微创治疗提供参考。
+- **李斯特菌菌尿症在致死性播散性李斯特菌病中的病例报告** ｜ Diagnostic Microbiology and Infectious Disease · 2026-11 · C 级 · 12 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43110553/)
+  - 该病例提示肠癌肝转移患者因免疫抑制可能发生罕见李斯特菌菌尿症，需警惕尿培养阳性作为播散性感染线索，但机制未明。
+- **肺活检同时发现两种肿瘤成分的三重原发癌一例报告** ｜ BMC Pulmonary Medicine · 2026-09 · C 级 · 12 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43133343/)
+  - 罕见三重原发癌病例提示肠癌肝转移患者需警惕多原发癌可能，强调病理与影像综合评估对避免误诊为转移的重要性。
+- **子宫内膜异位症术后结直肠漏选择性避免转流造口的病例系列** ｜ European Journal of Obstetrics & Gynecology and Reproductive Biology: X · 2026-12 · C 级 · 11 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140469/)
+  - 极少数高度选择的结直肠漏患者或可安全免于转流造口，但证据极弱，对肠癌术后漏的造口决策仅有间接提示，需前瞻性验证。
+- **造口周围转移性浸润致造口出口梗阻：一例造口形成后姑息性回肠造口病例报告** ｜ Journal of Surgical Case Reports · 2026-12 · C 级 · 10 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115591/)
+  - 本病例提示造口周围转移性浸润是造口出口梗阻的罕见原因，床旁检查及透视可能漏诊，对播散性恶性肿瘤患者应提高警惕并借助横断面影像明确诊断。
+- **撤稿声明：解毒三根汤通过Hippo信号通路调控EMT抑制结直肠癌细胞侵袭转移** ｜ Evidence-based Complementary and Alternative Medicine : Ecam · 2026 · C 级 · 10 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43129784/)
+  - 该文被撤稿，提示相关机制结论不可靠，肠癌肝转移研究需谨慎引用该通路数据并重视学术诚信。
+- **无法生成标题：文献信息不完整** ｜ Journal of Surgical Case Reports · 2026-12 · C 级 · 0 分 · [原文](https://pubmed.ncbi.nlm.nih.gov/43115915/)
+  - 所提供文献仅有标题片段与不完整摘要，无法评估其意义或对肠癌/肝转移研究的启示。
+
+## 临床试验动态（77 项）
+
+- NCT07147231 ｜ 抗癌药物Pidnarulex（CX-5461）联合另一种抗癌药物Cemiplimab（REGN2810）治疗难治性微卫星稳定结直肠癌的有效性研究 ｜ I 期 / II 期 ｜ 招募中
+- NCT04560712 ｜ 针灸用于接受手术的胰腺癌或结直肠癌患者术后疼痛管理 ｜ N/A ｜ 进行中·不再招募
+- NCT03516708 ｜ Epacadostat（INCB024360）加入局部晚期直肠癌患者术前放化疗 ｜ I 期 / II 期 ｜ 招募中
+- NCT07440290 ｜ DETERMINE Trial Treatment Arm 07: Dabrafenib in Combination With Trametinib in Adult, Paediatric and Teenage/Young Adult Patients With BRAF V600 Mutation-Positive Cancers. ｜ II 期 / III 期 ｜ 招募中
+- NCT05770102 ｜ DETERMINE Trial Treatment Arm 02: Atezolizumab in Adult, Paediatric and Teenage/Young Adult Patients With Cancers With High Tumour Mutational Burden (TMB) or Microsatellite Instability-high (MSI-high) or Proven Constitutional Mismatch Repair Deficiency (CMMRD) Disposition ｜ II 期 / III 期 ｜ 招募中
+- NCT07974226 ｜ Magnetic-assisted Colorectal ESD RCT ｜ N/A ｜ 进行中·不再招募
+- NCT05552755 ｜ Evaluate REC-4881 in Participants With Familial Adenomatous Polyposis (FAP) ｜ I 期 / II 期 ｜ 招募中
+- NCT04729322 ｜ Fecal Microbiota Transplant and Re-introduction of Anti-PD-1 Therapy (Pembrolizumab or Nivolumab) for the Treatment of Metastatic Colorectal Cancer in Anti-PD-1 Non-responders ｜ II 期 ｜ 进行中·不再招募
+- NCT04771520 ｜ Avapritinib for the Treatment of CKIT or PDGFRA Mutation-Positive Locally Advanced or Metastatic Malignant Solid Tumors ｜ II 期 ｜ 招募中
+- NCT07976722 ｜ Low Dose Radiotherapy Sequenced With PD-1 Inhibitor and Chemotherapy for Locally Advanced Microsatellite Stable Rectal Cancer:A Clinical Exploratory Study ｜ II 期 ｜ 尚未招募
+- NCT07975266 ｜ S-531011 Alone or in Combination With Pembrolizumab in Patients With Circulating Tumor DNA-Positive Colorectal Cancer After Curative Surgery ｜ II 期 ｜ 尚未招募
+- NCT05786716 ｜ DETERMINE Trial Treatment Arm 04: Trastuzumab in Combination With Pertuzumab in Adult, Paediatric and Teenage/Young Adult Patients With Cancers With HER2 Amplification or Activating Mutations ｜ II 期 / III 期 ｜ 招募中
+- NCT07974564 ｜ Structured Pelvic Floor Rehabilitation for Bowel Symptoms After Rectal Cancer Surgery ｜ N/A ｜ 招募中
+- NCT07602504 ｜ China Metastatic Liver Cancer Clinical Registry Cohort Database ｜ 观察性 ｜ 招募中
+- NCT06697964 ｜ High Resolution Anuscopy Study ｜ 观察性 ｜ 招募中
+- NCT07070622 ｜ Planed Organ Preservation for Low Rectal Cancer After Neoadjuvant Chemotherapy (OPLAR) ｜ II 期 ｜ 招募中
+- NCT04157985 ｜ 评估晚期实体瘤中PD-1/PD-L1抑制剂治疗时长 ｜ III 期 ｜ 终止
+- NCT07363408 ｜ Ivonescimab和ADG126单药及联合亚叶酸和氟尿嘧啶或FOLFIRI方案治疗微卫星稳定晚期/转移性结直肠癌 ｜ I 期 ｜ 招募中
+- NCT03597204 ｜ 香港粪便免疫化学检测和结肠镜筛查的有效性 ｜ N/A ｜ 已完成
+- NCT06436976 ｜ 益生菌ATG-F4在癌症患者中的效果 ｜ II 期 ｜ 终止
+- NCT07972458 ｜ A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers ｜ I 期 / II 期 ｜ 尚未招募
+- NCT06722183 ｜ Futibatinib in Combination With (Chemo)Immunotherapy in Colorectal Cancer and Other Solid Tumor Entities ｜ II 期 ｜ 进行中·不再招募
+- NCT07296887 ｜ CARE Tool Study Aim 3 ｜ N/A ｜ 招募中
+- NCT07973680 ｜ PR-CEAL: COMMUNITY OUTREACH GROUP ｜ N/A ｜ 已完成
+- NCT07774754 ｜ Radiotherapy Combined With Capeox Chemotherapy, Sintilimab and Suvemcitug in Locally Advanced pMMR Rectal Cancer:a Prospective Clinical Trial ｜ II 期 ｜ 尚未招募
+- NCT07341126 ｜ Use of a Novel Camera to Check the Bowel After Polyp or Tumour Removal ｜ 观察性 ｜ 尚未招募
+- NCT05141721 ｜ A Study of a Patient-Specific Neoantigen Vaccine in Combination With Immune Checkpoint Blockade for Patients With Metastatic Colorectal Cancer ｜ II 期 ｜ 已完成
+- NCT07542405 ｜ A Web-Based Program (Kindred) to Improve the Understanding of Genetic Cancer Risk and Cancer Genetic Testing ｜ N/A ｜ 邀请招募
+- NCT07972822 ｜ Comparison of Three Regional Anesthesia Blocks for Postoperative Analgesia in Laparoscopic Colon Cancer Surgery ｜ N/A ｜ 尚未招募
+- NCT04592003 ｜ French Colorectal ESD Cohort in Experts Centers ｜ 观察性 ｜ 招募中
+- NCT02970526 ｜ 奥沙利铂治疗对癌症幸存者的长期影响 ｜ 观察性 ｜ 已完成
+- NCT07968844 ｜ 舒更葡糖与新斯的明在加速康复外科（ERAS）方案下腹腔镜结直肠手术逆转中的比较 ｜ N/A ｜ 已完成
+- NCT06243393 ｜ Sacituzumab Govitecan治疗转移性结直肠癌 ｜ II 期 / III 期 ｜ 已完成
+- NCT05339230 ｜ 抗分泌因子在结直肠癌二氢嘧啶治疗中的作用 ｜ N/A ｜ 招募中
+- NCT07134296 ｜ 磁共振成像（MRI）引导的直肠癌保留计划 ｜ N/A ｜ 招募中
+- NCT03129139 ｜ Minelide™胶囊单药或联合白蛋白结合型紫杉醇治疗晚期实体瘤患者的1期、多中心、开放标签、剂量递增、安全性、药代动力学和药效学研究 ｜ I 期 ｜ 已完成
+- NCT06530303 ｜ 生物肿瘤浸润淋巴细胞疗法联合免疫治疗用于结肠癌和直肠癌 ｜ I 期 / II 期 ｜ 招募中
+- NCT06006923 ｜ 瑞戈非尼联合帕博利珠单抗或帕博利珠单抗治疗MSI-H结直肠癌 ｜ II 期 ｜ 终止
+- NCT06848465 ｜ 低剂量放疗联合免疫化疗治疗结直肠癌肝转移 ｜ I 期 ｜ 进行中·不再招募
+- NCT07209215 ｜ ctDNA-Informed Management of Early-Stage Rectal Cancer ｜ II 期 ｜ 尚未招募
+- NCT05351931 ｜ Role of Antisecretory Factor in Curative Radiochemotherapy for Anal Carcinoma ｜ N/A ｜ 招募中
+- NCT06263088 ｜ EQUITY GI: A Prospective Study to Enhance Quality, Inclusivity, and Trial Participation in Black Patients With Gastrointestinal Cancer. ｜ N/A ｜ 招募中
+- NCT07582003 ｜ S-Adenosylmethionine (SAMe) for Chemoprevention of Colorectal Adenomas ｜ I 期 ｜ 尚未招募
+- NCT05677958 ｜ Protein Intake in Patients With Colorectal or Lung Cancer When Receiving a Nutritional Supplement ｜ N/A ｜ 已完成
+- NCT06130280 ｜ A Study of Single Fraction Stereotactic Body Radiation Therapy (SBRT) Guided by Magnetic Resonance Imaging (MRI) in People With Liver Metastasis From Colorectal Cancer ｜ II 期 ｜ 招募中
+- NCT06047379 ｜ Safety and Efficacy of NEO212 in Patients With Astrocytoma IDH-mutant, Glioblastoma IDH-wildtype or Brain Metastasis ｜ I 期 / II 期 ｜ 招募中
+- NCT04094454 ｜ Intrafractional Vaginal Dilation in Anal Cancer Patients Undergoing Pelvic Radiotherapy ｜ N/A ｜ 招募中
+- NCT07337590 ｜ Anastomotic Safety and Surveillance Using Real-time Enhanced Sensing Using xBar ｜ N/A ｜ 招募中
+- NCT07969845 ｜ RIght-colon Retroflexion Plus Second Forward View in Preneoplastic LEsions Detection Study ｜ 观察性 ｜ 招募中
+- NCT07969832 ｜ Opioid-Free Versus Opioid-Based Anesthesia for Gastrointestinal Recovery After Laparoscopic Colorectal Cancer Surgery ｜ N/A ｜ 尚未招募
+- NCT05958199 ｜ NPX267用于已知表达HHLA2/B7-H7的实体瘤受试者的研究 ｜ I 期 ｜ 终止
+- NCT06052332 ｜ 老年局部晚期直肠癌患者传统新辅助治疗与全程新辅助治疗的疗效和安全性比较 ｜ N/A ｜ 进行中·不再招募
+- NCT01416714 ｜ 接受手术或活检的患者中胃癌、胃肠间质瘤（GIST）、食管癌、胰腺癌、肝细胞癌、胆道癌、神经内分泌肿瘤、腹膜间皮瘤、肛管癌和结直肠癌的组织采集 ｜ 观察性 ｜ 招募中
+- NCT04956640 ｜ LY3537982在具有特定基因突变（KRAS G12C）的癌症患者中的研究 ｜ I 期 / II 期 ｜ 进行中·不再招募
+- NCT03104439 ｜ 纳武利尤单抗和伊匹木单抗及放疗治疗MSS和MSI高结直肠癌和胰腺癌 ｜ II 期 ｜ 进行中·不再招募
+- NCT06636864 ｜ 鞘内吗啡对腹腔镜结直肠癌手术后恢复质量的影响 ｜ N/A ｜ 已完成
+- NCT03829462 ｜ Assessing a Regorafenib-irinotecan Combination Versus Regorafenib Alone in Metastatic Colorectal Cancer Patients ｜ III 期 ｜ 进行中·不再招募
+- NCT07801352 ｜ CapeOx Combined With Anti-PD1 Antibody Plus Dihydroartemisinin as Neoadjuvant or Conversion Therapy for Microsatellite Stable Locally Advanced and Metastatic Colorectal Cancer ｜ II 期 ｜ 招募中
+- NCT07260526 ｜ Response-adapted Total Neoadjuvant Therapy Guided by Induction Chemotherapy in Early- and Intermediate-risk Low Rectal Cancer for Implementation of a Watch-and-wait Strategy ｜ 观察性 ｜ 招募中
+- NCT04798898 ｜ Improving Survival of COlorectal LIver Metastases by RFA-mediated Immunostimulation ｜ N/A ｜ 招募中
+- NCT07279077 ｜ Node-Sparing Low-Dose Radiotherapy Concurrent With Chemotherapy and PD-1 Inhibitor in pMMR/MSS High-Risk Locally Advanced Colon Cancer: A Prospective, Single-Arm, Phase II Trial ｜ II 期 ｜ 招募中
+- NCT05362344 ｜ Colorectal Cancer Screening in Cystic Fibrosis ｜ 观察性 ｜ 已完成
+- NCT05245786 ｜ An Investigational Scan (64Cu-Labeled M5A Antibody) in Combination With SOC Chemotherapy and Radiotherapy in Locally Advanced Rectal Cancer ｜ 早期 I 期 ｜ 进行中·不再招募
+- NCT06974110 ｜ Study of Orally Administered MOMA-341 in Participants With Advanced or Metastatic Solid Tumors ｜ I 期 ｜ 进行中·不再招募
+- NCT07713472 ｜ 结肠癌术后腹部按摩 ｜ N/A ｜ 招募中
+- NCT07566897 ｜ 评估L19IL2联合Ruxolitinib治疗晚期实体瘤患者安全性和有效性的I期研究 ｜ I 期 ｜ 已撤回
+- NCT07963644 ｜ 植物性高蛋白饮食用于结直肠癌患者术前和术后 ｜ N/A ｜ 尚未招募
+- NCT07340567 ｜ 利用血液检测个体化选择III期结直肠癌患者术后化疗方案 ｜ III 期 ｜ 招募中
+- NCT06959849 ｜ 机器人辅助结直肠癌切除术：基于人群的患病率、趋势和结局分析 ｜ 观察性 ｜ 已完成
+- NCT04389086 ｜ 局部复发直肠癌的诱导化疗 ｜ III 期 ｜ 招募中
+- NCT04030637 ｜ 粪便DNA检测（COLOSAFE）用于结直肠癌筛查的诊断准确性 ｜ 观察性 ｜ 已完成
+- NCT06587152 ｜ 评估胸腹腔内镜手术系统有效性和安全性的临床试验 ｜ N/A ｜ 已完成
+- NCT03623152 ｜ Colorectal Neoplasia and Microbiota: Does Left Equal Right? ｜ 观察性 ｜ 已完成
+- NCT07029152 ｜ Screening for Anal Cancer in Men Who Have Sex With Men Using Pre-Exposure Prophylaxis ｜ N/A ｜ 招募中
+- NCT04653480 ｜ Surufatinib, Toripalimab and Chemotherapy in Second-line MT and MSS CRC ｜ II 期 ｜ 进行中·不再招募
+- NCT05955196 ｜ Test of CD47-SIRPα Inhibitors on the Immune Microenvironment Colon Cancer ｜ 观察性 ｜ 招募中
+- NCT03941080 ｜ Gut Microbiome Dynamics in Metastasized or Irresectable Colorectal Cancer ｜ 观察性 ｜ 招募中
+
+## 指南与共识（4 篇）
+
+- **HER2变异结直肠癌诊断与靶向治疗专家共识（2026版）** ｜ Zhonghua Wei Chang Wai Ke Za Zhi = Chinese Journal of Gastrointestinal Surgery · 2026-12 · [原文](https://pubmed.ncbi.nlm.nih.gov/43140032/)
+  - 该共识规范了HER2检测与靶向治疗，为HER2变异结直肠癌患者提供了标准化诊疗路径，提示肝转移患者也应重视HER2检测以指导精准治疗。
+- **低位直肠癌外科治疗指南（2026版）** ｜ Zhonghua Wei Chang Wai Ke Za Zhi = Chinese Journal of Gastrointestinal Surgery · 2026-11 · [原文](https://pubmed.ncbi.nlm.nih.gov/43126604/)
+  - 该指南系统规范低位直肠癌外科管理，强调根治与功能保留平衡，为肠癌肝转移综合治疗提供手术决策依据。
+- **无线动力胶囊在消化不良、恶心和便秘管理中的适当应用：美国RAND/UCLA专家共识** ｜ Neurogastroenterology and Motility · 2026-11 · [原文](https://pubmed.ncbi.nlm.nih.gov/43107884/)
+  - 该共识为无线动力胶囊在功能性胃肠病中的合理应用提供了标准化场景，虽不直接涉及肠癌，但强调便秘患者需排除结直肠癌警报症状，对肠癌筛查有间接参考价值。
+- **基于德尔菲共识的CRS+HIPEC组织学特异性教科书肿瘤学结局定义及生存验证** ｜ European Journal of Surgical Oncology : the Journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2026-10 · [原文](https://pubmed.ncbi.nlm.nih.gov/43111145/)
+  - 该研究首次通过国家德尔菲共识建立了跨腹膜表面恶性肿瘤的CRS+HIPEC教科书肿瘤学结局（TOO）框架，并验证TOO达成与总生存改善相关，为肠癌腹膜转移等疾病的围手术期质量评估和中心间比较提供了复合指标。
